@@ -8,8 +8,6 @@ We are currently in the Beta stage of development. During this stage the softwar
 
 ---
 
----
-
 # Installing Canvas
 
 ### MacOS
@@ -24,23 +22,23 @@ We are currently in the Beta stage of development. During this stage the softwar
 
 Canvas is a robust and flexible software that can create complicated and powerful designs, but also excels at helping you get up and running quickly for several common tasks typically found in live playback situations. What follows is a walkthrough of three examples of common use cases to get you ready for your next show. Because this is designed simply to help you start a show file, explanations of concepts will be brief, so we encourage you to check out the rest of the documentation!
 
-[Quick Start #1: Playback from a Cue List](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Quick%20Start%20#1%20Playback%20from%20a%20Cue%20List%202be73af95de7430a8e0c599f5b7444c6.md)
+[Quick Start #1: Playback from a Cue List](/Quick%20Start%20#1%20Playback%20from%20a%20Cue%20List.md)
 
-[Quick Start #2: Panning Between Several Speakers](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Quick%20Start%20#2%20Panning%20Between%20Several%20Speakers%2004b4ece47aa34bc79682ae25acf98060.md)
+[Quick Start #2: Panning Between Several Speakers](/Quick%20Start%20#2%20Panning%20Between%20Several%20Speakers.md)
 
-[Quick Start #3: External Control Through MIDI & OSC](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Quick%20Start%20#3%20External%20Control%20Through%20MIDI%20&%20OSC%20103c814c57704f3f821a651649664b17.md)
+[Quick Start #3: External Control Through MIDI & OSC](/Quick%20Start%20#3%20External%20Control%20Through%20MIDI%20&%20OSC.md)
 
 ---
 
 # The Canvas Workspace
 
-[The Canvas Workspace](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/The%20Canvas%20Workspace%208fc58d07ca3e4ca0853dcf18491d9516.md)
+[The Canvas Workspace](/The%20Canvas%20Workspace.md)
 
 ---
 
 # The Canvas Launcher
 
-[The Canvas Launcher](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/The%20Canvas%20Launcher%207513147b5ce64d83befd332a948b0494.md)
+[The Canvas Launcher](/The%20Canvas%20Launcher.md)
 
 ---
 
@@ -50,9 +48,9 @@ Canvas’ interface is built around windows that each provide specific functiona
 
 ## Basic Vs Advanced
 
-[Basic View](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Basic%20View%202a390c56420e48fdbda61b03c46bd4f5.md)
+[Basic View](/Basic%20View.md)
 
-[Advanced View](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Advanced%20View%202af0c2125d944faeaa0783c5bcdf266c.md)
+[Advanced View](/Advanced%20View.md)
 
 ## Working With Views
 
