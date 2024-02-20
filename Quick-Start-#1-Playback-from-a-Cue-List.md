@@ -14,8 +14,8 @@ The layout has two main sections: The Cue List (## Needs a backlink) and The Det
 </aside>
 
 With the preferences window open, you now select the `Audio` tab, which presents you with the an overview of the entire system that will be used. It is important to note that Canvas abstracts the `Audio System` from the actual hardware that is used to play back the audio, since you can have several computers all working together on the same ‘system.’ For more information, see [Audio System](Basic%20View.md). For our purposes, click on the `Users` sub-tab on the top, which will let you select the audio interface to use. In the example below, the Focusrite 4i4 was used, and thus selected to be the `output device`. The `Input Device` can be left as whatever the default value was. 
-
-[[/images/QS1_03.gif|image]]
+<!-- ![](/images/QS1_03.GIF) -->
+[[/images/QS1_03.GIF|image]]
 
 Now with the proper audio interface selected, we can begin building our showfile! To get started, we will take the audio files that we have already sourced, and simply drag them into the cue list. 
 
