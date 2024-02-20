@@ -2,7 +2,7 @@
 
 After opening Canvas, create a new workspace and select where you want to save your workspace. It is important to note that Canvas automatically makes a copy of all audio into a local directory, so make sure that wherever you save your workspace, it has enough space to hold all the audio files that you will use (for more information, see [The Canvas Workspace](The%20Canvas%20Workspace%208fc58d07ca3e4ca0853dcf18491d9516.md)). 
 
-![QS1_01.png](/Media/QS1_01.png)
+![QS1_01.png](Media/QS1_01.png)
 
 After creating a user, you are presented with [The Canvas Launcher](The%20Canvas%20Launcher%207513147b5ce64d83befd332a948b0494.md). For this demonstration, click on `Open Basic View.` You will be presented with the following set of views, referred to as a `Basic Layout`. 
 
