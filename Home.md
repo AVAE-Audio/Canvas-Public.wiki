@@ -22,23 +22,23 @@ We are currently in the Beta stage of development. During this stage the softwar
 
 Canvas is a robust and flexible software that can create complicated and powerful designs, but also excels at helping you get up and running quickly for several common tasks typically found in live playback situations. What follows is a walkthrough of three examples of common use cases to get you ready for your next show. Because this is designed simply to help you start a show file, explanations of concepts will be brief, so we encourage you to check out the rest of the documentation!
 
-[Quick Start #1: Playback from a Cue List](/Quick%20Start%20#1%20Playback%20from%20a%20Cue%20List.md)
+[Quick Start #1: Playback from a Cue List](/Subpages/Quick%20Start%20#1%20Playback%20from%20a%20Cue%20List.md)
 
-[Quick Start #2: Panning Between Several Speakers](/Quick%20Start%20#2%20Panning%20Between%20Several%20Speakers.md)
+[Quick Start #2: Panning Between Several Speakers](/Subpages/Quick%20Start%20#2%20Panning%20Between%20Several%20Speakers.md)
 
-[Quick Start #3: External Control Through MIDI & OSC](/Quick%20Start%20#3%20External%20Control%20Through%20MIDI%20&%20OSC.md)
+[Quick Start #3: External Control Through MIDI & OSC](/Subpages/Quick%20Start%20#3%20External%20Control%20Through%20MIDI%20&%20OSC.md)
 
 ---
 
 # The Canvas Workspace
 
-[The Canvas Workspace](/The%20Canvas%20Workspace.md)
+[The Canvas Workspace](/Subpages/The%20Canvas%20Workspace.md)
 
 ---
 
 # The Canvas Launcher
 
-[The Canvas Launcher](/The%20Canvas%20Launcher.md)
+[The Canvas Launcher](/Subpages/The%20Canvas%20Launcher.md)
 
 ---
 
@@ -48,9 +48,9 @@ Canvas’ interface is built around windows that each provide specific functiona
 
 ## Basic Vs Advanced
 
-[Basic View](/Basic%20View.md)
+[Basic View](/Subpages/Basic%20View.md)
 
-[Advanced View](/Advanced%20View.md)
+[Advanced View](/Subpages/Advanced%20View.md)
 
 ## Working With Views
 
