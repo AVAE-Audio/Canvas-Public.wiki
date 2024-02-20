@@ -1,1 +1,1 @@
-avae.io to learn more and join our Discord!
+[Visit our website](avae.io) to learn more and join our Discord!
