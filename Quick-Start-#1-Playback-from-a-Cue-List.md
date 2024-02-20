@@ -1,4 +1,4 @@
-After opening Canvas, create a new workspace and select where you want to save your workspace. It is important to note that Canvas automatically makes a copy of all audio into a local directory, so make sure that wherever you save your workspace, it has enough space to hold all the audio files that you will use (for more information, see [The Canvas Workspace](The%20Canvas%20Workspace%208fc58d07ca3e4ca0853dcf18491d9516.md)). 
+After opening Canvas, create a new workspace and select where you want to save your workspace. It is important to note that Canvas automatically makes a copy of all audio into a local directory, so make sure that wherever you save your workspace, it has enough space to hold all the audio files that you will use (for more information, see [The Canvas Workspace](The%20Canvas%20Workspace.md)). 
 
 ![image](https://github.com/christopherbaine/Canvas-Public/assets/43211247/b8ced424-42fb-4ecc-a800-6f4fefeedb93)
 
