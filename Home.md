@@ -10,7 +10,7 @@ We are currently in the Beta stage of development. During this stage the softwar
 
 Canvas is a robust and flexible software that can create complicated and powerful designs, but also excels at helping you get up and running quickly for several common tasks typically found in live playback situations. What follows is a walkthrough of three examples of common use cases to get you ready for your next show. Because this is designed simply to help you start a show file, explanations of concepts will be brief, so we encourage you to check out the rest of the documentation!
 
-[Quick Start #1: Playback from a Cue List](/Quick%20Start%20#1%20Playback%20from%20a%20Cue%20List.md)
+[Quick Start #1: Playback from a Cue List](https://github.com/christopherbaine/Canvas-Public/wiki/Quick-Start-%231-Playback-from-a-Cue-List)
 
 [Quick Start #2: Panning Between Several Speakers](/Quick%20Start%20#2%20Panning%20Between%20Several%20Speakers.md)
 
