@@ -1,8 +1,5 @@
-# Quick Start #1: Playback from a Cue List
-
 After opening Canvas, create a new workspace and select where you want to save your workspace. It is important to note that Canvas automatically makes a copy of all audio into a local directory, so make sure that wherever you save your workspace, it has enough space to hold all the audio files that you will use (for more information, see [The Canvas Workspace](The%20Canvas%20Workspace%208fc58d07ca3e4ca0853dcf18491d9516.md)). 
 
-![QS1_01.png](Media/QS1_01.png)
 ![image](https://github.com/christopherbaine/Canvas-Public/assets/43211247/b8ced424-42fb-4ecc-a800-6f4fefeedb93)
 
 After creating a user, you are presented with [The Canvas Launcher](The%20Canvas%20Launcher%207513147b5ce64d83befd332a948b0494.md). For this demonstration, click on `Open Basic View.` You will be presented with the following set of views, referred to as a `Basic Layout`. 
@@ -16,9 +13,9 @@ The layout has two main sections: The Cue List (## Needs a backlink) and The Det
 
 </aside>
 
-With the preferences window open, you now select the `Audio` tab, which presents you with the an overview of the entire system that will be used. It is important to note that Canvas abstracts the `Audio System` from the actual hardware that is used to play back the audio, since you can have several computers all working together on the same ‘system.’ For more information, see [Audio System](Audio%20System%2036c70b0249f54697b32b7b2e7c2ddc6d.md). For our purposes, click on the `Users` sub-tab on the top, which will let you select the audio interface to use. In the example below, the Focusrite 4i4 was used, and thus selected to be the `output device`. The `Input Device` can be left as whatever the default value was. 
+With the preferences window open, you now select the `Audio` tab, which presents you with the an overview of the entire system that will be used. It is important to note that Canvas abstracts the `Audio System` from the actual hardware that is used to play back the audio, since you can have several computers all working together on the same ‘system.’ For more information, see [Audio System](Basic%20View.md). For our purposes, click on the `Users` sub-tab on the top, which will let you select the audio interface to use. In the example below, the Focusrite 4i4 was used, and thus selected to be the `output device`. The `Input Device` can be left as whatever the default value was. 
 
-![Selecting the interface.gif](/Media/QS1_03.GIF)
+[[/images/QS1_03.gif]]
 
 Now with the proper audio interface selected, we can begin building our showfile! To get started, we will take the audio files that we have already sourced, and simply drag them into the cue list. 
 
