@@ -7,7 +7,7 @@ After opening Canvas, create a new workspace and select where you want to save y
 
 After creating a user, you are presented with [The Canvas Launcher](The%20Canvas%20Launcher%207513147b5ce64d83befd332a948b0494.md). For this demonstration, click on `Open Basic View.` You will be presented with the following set of views, referred to as a `Basic Layout`. 
 
-![Screen Shot 2023-07-01 at 10.21.45 PM.png](/Media/QS1_02.PNG)
+[[/images/QS1_02.PNG|image]]
 
 The layout has two main sections: The Cue List (## Needs a backlink) and The Detail Section (## Needs a backlink). Before continuing, it is important to check that your `Audio Playback Device` is set correctly. Start by opening the preferences for your workspace; on Mac, click on `Canvas-Beta` in the menu bar, and then preferences. On Windows, it is under File → Preferences. On Linux, ##.
 
