@@ -2,7 +2,7 @@
 
 The `Basic` tab provides general information specific to the element, such as naming, and its location in the workspace. 
 
-![Screen Shot 2023-09-01 at 10.20.10 AM.png](Basics%20fb940462c3454e12bdbc3afb67b3b8e4/Screen_Shot_2023-09-01_at_10.20.10_AM.png)
+[[/images/ElementBasics/Screen_Shot_2023-09-01_at_10.20.10_AM.png]]
 
 # Naming
 
