@@ -10,11 +10,11 @@ We are currently in the Beta stage of development. During this stage the softwar
 
 Canvas is a robust and flexible software that can create complicated and powerful designs, but also excels at helping you get up and running quickly for several common tasks typically found in live playback situations. What follows is a walkthrough of three examples of common use cases to get you ready for your next show. Because this is designed simply to help you start a show file, explanations of concepts will be brief, so we encourage you to check out the rest of the documentation!
 
-[Quick Start #1: Playback from a Cue List](https://github.com/christopherbaine/Canvas-Public/wiki/Quick-Start-%231-Playback-from-a-Cue-List)
+[Quick Start #1: Playback from a Cue List](Quick%20Start%20#1%20Playback%20from%20a%20Cue%20List)
 
-[Quick Start #2: Panning Between Several Speakers](/Quick%20Start%20#2%20Panning%20Between%20Several%20Speakers.md)
+[Quick Start #2: Panning Between Several Speakers](Quick%20Start%20#2%20Panning%20Between%20Several%20Speakers)
 
-[Quick Start #3: External Control Through MIDI & OSC](/Quick%20Start%20#3%20External%20Control%20Through%20MIDI%20&%20OSC.md)
+[Quick Start #3: External Control Through MIDI & OSC](Quick%20Start%20#3%20External%20Control%20Through%20MIDI%20&%20OSC)
 
 ---
 
@@ -22,7 +22,7 @@ Canvas is a robust and flexible software that can create complicated and powerfu
 
 A `Canvas Workspace` is your show file, but consists of more than just that. When you create your workspace (as seen in [The Canvas Launcher](https://github.com/christopherbaine/Canvas-Public/wiki#the-canvas-launcher)) it will create a folder. That folder will contain your workspace as a `.canvasx` file type, an `Audio Files` folder, a `Backup Files` folder, an `ImageFiles` folder, a `logs` folder, and a `workspaceInfo.xml` as pictured below in a MacOS Finder environment. 
 
-![Screen Shot 2023-07-10 at 3.50.07 PM.png](The%20Canvas%20Workspace%208fc58d07ca3e4ca0853dcf18491d9516/Screen_Shot_2023-07-10_at_3.50.07_PM.png)
+[[/images/CanvasWorkspace.PNG]]
 
 ## Audio Files
 

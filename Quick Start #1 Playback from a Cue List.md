@@ -2,7 +2,7 @@ After opening Canvas, create a new workspace and select where you want to save y
 
 ![image](https://github.com/christopherbaine/Canvas-Public/assets/43211247/b8ced424-42fb-4ecc-a800-6f4fefeedb93)
 
-After creating a user, you are presented with [The Canvas Launcher](The%20Canvas%20Launcher%207513147b5ce64d83befd332a948b0494.md). For this demonstration, click on `Open Basic View.` You will be presented with the following set of views, referred to as a `Basic Layout`. 
+After creating a user, you are presented with [The Canvas Launcher](The%20Canvas%20Launcher). For this demonstration, click on `Open Basic View.` You will be presented with the following set of views, referred to as a `Basic Layout`. 
 
 [[/images/QS1_02.PNG|image]]
 
@@ -30,11 +30,11 @@ An important thing to understand about the cue list in Canvas is that you can se
 
 </aside>
 
-![Lock Queued to Selected.gif](/Media/QS1_05.GIF)
+[[/images/QS1_05.GIF]]
 
 Now, you are ready to play your first cue in Canvas! Simply select your first cue, then press the big green `Go` button (or press `spacebar`) to play the cue. Whatever is encircled by the green square shows where the playhead is, and is the cue that will be played next. After starting that cue, you will notice the playhead advances to the next cue in the list, and that the timer in the `fired` column begins advancing, show you how much time has elapsed since the start of the cue. Pressing `Stop` (or hitting `Escape`) will stop all the cues in the playlist that are playing. 
 
-![Pressing Go.gif](/Media/QS1_06.gif)
+[[/images/QS1_06.gif]]
 
 So now that you’ve played your awesome cues, you’ve discovered it is too loud. The easiest way to adjust the level would be by adjusting the `Main Volume` slider in the `Mixer` tab for the selected cue. For more information on what other ways you can adjust volume, we recommend checking out ##Multitrack Element and ##Mixer. 
 
@@ -43,13 +43,13 @@ So now that you’ve played your awesome cues, you’ve discovered it is too lou
 
 </aside>
 
-![Adjusting Volume.gif](/Media/QS1_07.gif)
+[[/images/QS1_07.gif]]
 
 Another task that is commonly required is fading out a cue. Canvas has several built in cues that make this easy to accomplish. While you can create several types of custom fades, Canvas includes, by default, a `Fade In` and `Fade Out` for you to use. If you want to fade in your cue, click the carrot (drop down menu?) under the `Action` column for the cue you wish to fade in. You will notice that you have two additional options, `Fire: Fade In` and `Fire: Fade Out`. Select the first option. 
 
 To fade out the cue later on in the stack, start by duplicating the cue (accessed by `Right clicking` then selecting `duplicate cue`). Then, simply click on the same menu and under the `Action` column, and select `Fire: Fade Out`. By default, the fade out cue will stop the cue when the fade is done. 
 
-![Fade in and out.gif](/Media/QS1_08.gif)
+[[/images/QS1_08.gif]]
 
 If you want to adjust how long the fade takes, select the cue you want to adjust and then go to the `Fades` tab at the bottom. Select the fade you want to adjust, and then type in your desired length in the box labeled `Full Duration`. 
 
@@ -58,6 +58,6 @@ If you want to adjust how long the fade takes, select the cue you want to adjust
 
 </aside>
 
-![Adjusting Fade Time.gif](/Media/QS1_09.GIF)
+[[/images/QS1_09.GIF]]
 
 Made with Canvas v0.9.1
