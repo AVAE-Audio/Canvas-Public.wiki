@@ -1,8 +1,6 @@
-# The Canvas Launcher
-
 Welcome to the Canvas Launcher. This is the first window you see when opening the Canvas application.
 
-![Screen Shot 2023-07-10 at 3.23.38 PM.png](The%20Canvas%20Launcher%207513147b5ce64d83befd332a948b0494/Screen_Shot_2023-07-10_at_3.23.38_PM.png)
+[[/images/CanvasLauncher/Screen_Shot_2023-07-10_at_3.23.38_PM.png]]
 
 *Very quickly in the bottom left you can change from Dark mode to Light mode and in the bottom right you can see your version number.* 
 
