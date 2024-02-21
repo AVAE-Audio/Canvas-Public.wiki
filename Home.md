@@ -101,7 +101,7 @@ Selecting an element will populate the `Details` view with information about tha
 
 ## Element Basics
 
-[Basics](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Basics%20fb940462c3454e12bdbc3afb67b3b8e4.md)
+[Basics](Basics)
 
 ## Actions
 
