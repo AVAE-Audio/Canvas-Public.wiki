@@ -31,11 +31,11 @@ Canvas is built around a server-client model. This serves as an effective way to
 
 </aside>
 
-![Screen Shot 2023-07-12 at 2.32.52 PM.png](The%20Canvas%20Launcher%207513147b5ce64d83befd332a948b0494/Screen_Shot_2023-07-12_at_2.32.52_PM.png)
+[[/images/CanvasLauncher/Screen_Shot_2023-07-12_at_2.32.52_PM.png]]
 
 After selecting the workspace you want to connect to, you are presented with three options, `Launch as Client`, `New Additional`, and `Open Additional`. 
 
-![Screen Shot 2023-07-12 at 2.46.17 PM.png](The%20Canvas%20Launcher%207513147b5ce64d83befd332a948b0494/Screen_Shot_2023-07-12_at_2.46.17_PM.png)
+[[/images/CanvasLauncher/Screen_Shot_2023-07-12_at_2.46.17_PM.png]]
 
 ### Launch as Client
 
