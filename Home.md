@@ -61,7 +61,7 @@ The ``WorkspaceInfo.XML`` file is a simple file that Canvas uses to help keep tr
 # The Canvas Launcher
 
 [The Canvas Launcher](The%20Canvas%20Launcher) is the first window you see when you open Canvas. Check out more about it here! 
-[[/images/CanvasLauncher/Screen_Shot_2023-07-10_at_3.23.38_PM.png]]
+[[images/CanvasLauncher/BlankLauncher.png]]
 
 ---
 
