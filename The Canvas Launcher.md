@@ -1,12 +1,12 @@
 Welcome to the Canvas Launcher. This is the first window you see when opening the Canvas application.
 
-[[/images/CanvasLauncher/Screen_Shot_2023-07-10_at_3.23.38_PM.png]]
+[[images/CanvasLauncher/BlankLauncher.png]]
 
-*Very quickly in the bottom left you can change from Dark mode to Light mode and in the bottom right you can see your version number.* 
+*💡 In the bottom left you can change from Dark mode to Light mode and in the bottom right you can see your version number.* 
 
 ## Overview
 
-There is a row of buttons at the top to do primary functions. Under `Recent Workspaces` you will see any local Canvas workspaces you have opened before. If you delete the workspace from your computer or remove the drive with the workspace on it, it will be removed from this list. There is also a `Shared Workspaces` section we will summarize later on. 
+There is a row of buttons at the top to do primary functions. Under `Recent Workspaces` you will see any local Canvas workspaces you have opened before. If you delete the workspace from your computer or remove the drive with the workspace on it, it will be removed from this list. There is also a `Shared Workspaces` section that will be summarized later on. 
 
 ## New/Open/Manage Workspace
 
@@ -15,13 +15,14 @@ There are three buttons to conduct primary functions in the window.
 
 After creating or opening a workspace, you are prompted to select (or create) a `User`. The user is how you can identify which computer on a network is which, as well as serves a way to save preferences such as dark/light mode, or if you prefer to scroll to zoom. 
 
-Once a user is selected, you are directed to the `Manage Workspaces` tab. This gives you an overview of all the elements of your workspace, such as where files will be stored and showing you any users connected to your system. It is also lets you select the view you want your project to start in, either [Basic View](Basic%20View%202a390c56420e48fdbda61b03c46bd4f5.md) or [Advanced View](Advanced%20View%202af0c2125d944faeaa0783c5bcdf266c.md). Selecting one of those options is not permanent; you can adjust your views later as described in [Views](Canvas%20Features%20458051b081444521addeb6aaa41f9755/Views%201233e5910c1b4d60bb20d5d17f95fbf8.md), this just serves as a way to quickly get started. 
+Once a user is selected, you are directed to the `Manage Workspaces` tab. This gives you an overview of all the information about your workspace, such as where files will be stored and showing you any users connected to your system. It is also where you select which of the two [Primary Layouts](Primary%20Layouts) you want to use, ``Basic`` or ``Advanced``. Selecting one of those options is not permamnent; you can adjust your layout at any time (see __ for more details) this just serves as a way to quickly get started. 
+<!-- TODO: Link this to whatever page it ends up being -->
 
 ## Shared Workspaces
 
 Canvas is built around a server-client model. This serves as an effective way to let collaborators all work together at once, or to distribute an audio system throughout a venue that would be otherwise difficult to make a cohesive design in, for example. The `Shared Workspaces` section automatically discovers any other instances of Canvas running on the local network. 
 
-<aside>
+<aside>˝
 💡 If you are going to remotely connect to a workspace on another computer, it is *highly* recommended that you use a wired connection.
 
 </aside>
