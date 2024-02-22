@@ -1,8 +1,8 @@
 <details><summary> [Main Documentation] (Home) </summary>
 
 * [Quickstart Guides](Home/#Quick%20Start%20Guides)
-* [The Canvas Workspace](#The%20Canvas%20Workspace)
-* [The Launcher](#The%20Canvas%20Launcher)
+* [The Canvas Workspace](Home/#The%20Canvas%20Workspace)
+* [The Launcher](Home/#The%20Canvas%20Launcher)
 * [Layouts](Home/#Layouts)
 
 </details>

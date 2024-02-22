@@ -79,27 +79,27 @@ Selecting an element will populate the `Details` view with information about tha
 >[!TIP]
 >You can switch between the tabs by pressing the numbers across the top of your keyboard; `1` will navigate to the Basic tab, `2` will navigate to Actions, `3` will go to Connections, and so forth (depending on how many extra tabs the element has in the Details view).
 
-### Element Basics
-
-[Basics](Elements%20-%20Basics)
-
-### Actions
-
-[Actions](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Actions%2045a86a9b1b08460182511723a90bf091.md)
-
-### Connections
-
-[Connections](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Connections%20bbbecded70df4f4489f1bccd156d892d.md)
+Start by learning more about [Element Basics](Elements%20-%20Basics) that are shared across all elements and the two major factors that make Canvas work like it does: 
+* [Actions]()
+* [Connections]()
 
 ## List of Elements
 
-[Untitled Database](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Untitled%20Database%20d1cade660c3c46e1998f37812edda6c9.csv)
+| Control | Audio | External |
+| --- | --- | --- |
+| [Meta]() | [Multi-Track]() | [Timecode Generator]() |
+| [Group]() | [Plugin]() | [Netowrk]() |
+| [State]() | [Single-Track]() | [OSC]() |
+| [Clock]() | [Delay]() | [Ableton Link]() |
+| [Trigger]() | [Panner]() | [MIDI]() |
+| [Logic]() | [Noise]() | [Timecode Trigger]() |
+| [XY]() | [Mixer]() |
+| [A/B Switcher]() | |
+| [Slider]() | |
 
 ## Element Templates
 
 ---
-
-<!-- It felt more pertinent to start with Elements rather than Layouts, so I swapped the ordrer; if I was a high school teacher just looking to figure out how to set up a basic workspace, I'd probably be more concerned with elements than a globals view. Not married to the idea though -->
 
 # Layouts
 
@@ -125,7 +125,15 @@ A Word on view-dependent shortcuts (need to mention somewhere that keyboard shor
 
 ## General
 
-[General Preferences](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/General%20Preferences%200d9cb8d41ca8482590508840185beb5c.md)
+The `General` preferences sets workspace behavior that is stored and carried over with each user. This way, if you need to switch computers all of your settings will move as well. 
+
+`Workspace` provides for autosave and font sizes for the workspace. Backups are stored in the `backupfiles` folder that is created and stored in the larger project folder. This folder can start to grow after a while, so it is recommended that during run of show you decrease the frequency of the autosave, or regularly go through and keep selected ones for an archival during the technical process. 
+
+`Layout` provides options for navigating the workspace. When `Scroll to Zoom` is enabled, you can pan around the workspace by using `cmd/ctrl + click`. When it is disabled, you can use the mouse-wheel to scroll vertically, and `shift + scroll` to scroll horizontally. `Auto-Focus Selected Elements` will center the workspace around whatever element you select. The Grid options provide a way to automatically place elements along a pre-defined grid in both edit and production modes, with options for controlling how big those grids are. 
+
+`Cues` controls behaviors associated with the Cue List. `Lock Queue To Selected` is the same option that is provided by the small lock on the bottom right of the `Cues` view, allowing you to be able to select and edit cues separately from the playhead (when the option is *disabled*) or select cues to edit them and have the playhead follow that selection (when the option is *enabled*). `Auto-Add Element to Cue List` will add every element you create in all the canvases to the Cue List. `Auto-Number Cues` will increment every cue you add to the list by the value list below. 
+
+`Connections` lets you control whether or not you want to auto route audio to the main system (or any other system you’ve created), and whether you want connections to be represented visually with a curve or by a straight line.
 
 ## Audio
 
@@ -141,41 +149,15 @@ In summary, there are several steps that audio will take after leaving the final
 
 The `Keyboard` section allows you to adjust any of the hotkeys that are built into Canvas. By pressing the `x` at the far right of the row, you can remove a hotkey to disable it. Double clicking the keystroke it has listed (or a blank space if you’ve removed the option) will allow you to type in whatever combination you’d like to use for that particular action. 
 
-## OSC
+## Aditional Preferences Menu Information
 
-[OSC Preferences](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/OSC%20Preferences%2089a619a4855e442ba40f30176dcdc42f.md)
-
-## Network
-
-[Network preferences](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Network%20preferences%203fc54ac68dc749b28f40235ef482cf5b.md)
-
-## MIDI
-
-[MIDI Preferences](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/MIDI%20Preferences%20ff7fe7ef05b5433d8a465928c7ebb1d3.md)
-
-## Ableton Link
-
-## Timecode
-
-[Timecode Preferences](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Timecode%20Preferences%20c2594f8f1efc47d5873e70c33f40ab4a.md)
-
-## Plugins
-
-The `Plugins` section simply provides a list of all the plugins that Canvas found on your computer. You have the option to re-scan or clear the list to help with troubleshooting. 
-
-## States
-
-## Users
-
-[Users Preferences](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Users%20Preferences%20f851cf5c81954a5a8dd0a29505ebec6b.md)
-
-## Playheads
-
-[Playheads Preferences](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Playheads%20Preferences%20d95d2f4b6f514365aab4addec47e1bdc.md)
-
-## Templates
-
-[Templates Preferences](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Templates%20Preferences%20908a948c7b8d4420843235c6e32873b9.md)
+| External Connections | Internal Preferences |
+| --- | --- |
+| [Network]() | [Users]() |
+| [OSC]() | [States]() |
+| [MIDI]() | [Templates]() |
+| [Timecode]() | [Playheads]() |
+| [Ableton Link]() | [Plugins]() |
 
 # Server/Client
 
