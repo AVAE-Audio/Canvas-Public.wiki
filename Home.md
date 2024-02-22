@@ -65,6 +65,43 @@ The ``WorkspaceInfo.XML`` file is a simple file that Canvas uses to help keep tr
 
 ---
 
+
+# Elements
+
+Elements are the core of what Canvas can do. Elements are what play back audio, manipulate control parameters or playback, and allow Canvas to communicate with other machines. Elements can be added to a workspace in a variety of ways. `Right clicking` on the workspace will reveal a menu with an `Add Element` option at the top, or the same menu can be found in the menu bar under `Elements`. Shortcuts can also be modified to create hotkeys for adding elements, which can be found and changed in the [Keyboard](#keyboard) section of the preferences page. 
+<!-- TODO: Preferences will probably get its own page, so this keybaord section link will need to be adjusted  -->
+
+Elements fall under 1 of 3 categories, `Control`, `Audio`, and `External`. `Control` elements are used to control various aspects of the workspace; things like creating triggers, generating XY values, or time-of-day triggers. `Audio` elements all manipulate audio in some way, such as playing back tracks or routing audio through a panner. `External` elements allow Canvas to interact with hardware and software outside of the Canvas workspace. This could be things like receiving MIDI control information from a keyboard controller, or sending timecode to a video playback device. When adding elements, you are presented with the 3 different categories first to help you navigate to your desired element quickly (rather than having to sift through all of them alphabetically. 
+
+Selecting an element will populate the `Details` view with information about that element. All elements share three common tabs in the details view, `Basic`, `Actions`, and `Connections`. While some specifics might change between elements (like default actions that are automatically populated), the tabs and general behavior are all the same, and are described here.
+
+<aside>
+💡 You can switch between the tabs by pressing the numbers across the top of your keyboard; `1` will navigate to the Basic tab, `2` will navigate to Actions, `3` will go to Connections, and so forth (depending on how many extra tabs the element has in the Details view).
+
+</aside>
+
+### Element Basics
+
+[Basics](Basics)
+
+### Actions
+
+[Actions](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Actions%2045a86a9b1b08460182511723a90bf091.md)
+
+###´
+
+[Connections](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Connections%20bbbecded70df4f4489f1bccd156d892d.md)
+
+## List of Elements
+
+[Untitled Database](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Untitled%20Database%20d1cade660c3c46e1998f37812edda6c9.csv)
+
+## Element Templates
+
+---
+
+<!-- It felt more pertinent to start with Elements rather than Layouts, so I swapped the ordrer; if I was a high school teacher just looking to figure out how to set up a basic workspace, I'd probably be more concerned with elements than a globals view. Not married to the idea though -->
+
 # Layouts
 
 Canvas’ interface is built around windows that each provide specific functionality. Each window can be resized, adjusted, and manipulated in a variety of ways. For many, this provides the flexibility needed to craft their interface to the specific needs of their particular production. For others, getting up and running quickly is of more importance. To this end, Canvas includes two ‘primary’ layouts, `Basic` and `Advanced`. [Start by checking out a brief overview of the primary layouts](Primary%20Layouts) before continuing on to a more in-depth discussion of the possibilities that Canvas’ layout system provides. 
@@ -82,39 +119,6 @@ A Word on view-dependent shortcuts (need to mention somewhere that keyboard shor
 [List of Views]()
 
 ## Production View
-
----
-
-# Elements
-
-Elements are the core of what Canvas can do. Elements are what play back audio, manipulate control parameters or playback, and allow Canvas to communicate with machines. Elements can be added to a workspace in a variety of ways. `Right clicking` on the workspace will reveal a menu with an `Add Element` option at the top, or the same menu can be found in the menu bar under `Elements`. Shortcuts can also be modified to create hotkeys for adding elements, which can be found and changed in the `Keyboard` section of the preferences page. 
-
-Elements fall under 1 of 3 categories, `Control`, `Audio`, and `External`. `Control` elements are used to control various aspects of the workspace; things like creating triggers, generating XY values, or time-of-day triggers. `Audio` elements all manipulate audio in some way, such as playing back tracks or routing audio through a panner. `External` elements allow Canvas to interact with hardware and software outside of the Canvas workspace. This could be things like receiving MIDI control information from a keyboard controller, or sending timecode to a video playback device. When adding elements, you are presented with the 3 different categories first to help you navigate to your desired element quickly (rather than having to sift through all of them alphabetically. 
-
-Selecting an element will populate the `Details` view with information about that element. All elements share three common tabs in the details view, `Basic`, `Actions`, and `Connections`. While some specifics might change between elements (like default actions that are automatically populated), the tabs and general behavior are all the same, and are described here.
-
-<aside>
-💡 You can switch between the tabs by pressing the numbers across the top of your keyboard; `1` will navigate to the Basic tab, `2` will navigate to Actions, `3` will go to Connections, and so forth (depending on how many extra tabs the element has in the Details view).
-
-</aside>
-
-## Element Basics
-
-[Basics](Basics)
-
-## Actions
-
-[Actions](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Actions%2045a86a9b1b08460182511723a90bf091.md)
-
-## Connections
-
-[Connections](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Connections%20bbbecded70df4f4489f1bccd156d892d.md)
-
-## List of Elements
-
-[Untitled Database](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Untitled%20Database%20d1cade660c3c46e1998f37812edda6c9.csv)
-
-## Element Templates
 
 ---
 
