@@ -29,18 +29,18 @@ A `Canvas Workspace` is your show file, but consists of more than just that. Whe
 
 Currently, Canvas is locked to 24-Bit/48kHz .wav files; therefore, when files are brought into your Canvas Project they are copied into your `Audio Files` folder and converted to 24/48. *Should you have any additional servers online you will get options to upload to those as well or not.* 
 
-<aside>
-💡 If you can customize the render directory for your DAW, you can render your files directly into the `Audio Files Folder` and they will appear in The Palette. <!--It does not appear we can hyperlink within one of these asides, just FYI ## MK: Interesting, good to know. It also looks like the aside doesn't do much much visually in Github so might be worth just removing (but keep the 💡) --> ⚠️ Be cautious of this.⚠️ If the files put directly into the folder are not 24/48 there will be a sample rate mismatch on playback
+>[!CAUTION]
+>If you can customize the render directory for your DAW, you can render your files directly into the `Audio Files Folder` and they will appear in The Palette. <!--It does not appear we can hyperlink within one of these asides, just FYI ## MK: Interesting, good to know. It also looks like the aside doesn't do much much visually in Github so might be worth just removing (but keep the 💡) --> ⚠️Be cautious of this⚠️ If the files put directly into the folder are not 24/48 there will be a sample rate mismatch on playback
 <!-- TODO: If we end up ditching asides, then we should link 'The Palette' -->
 
-</aside>
 
 ## Backup Files
 
 Canvas, by default, saves a copy of the project file every 5 minutes and keeps it in the `Backup Files` folder. This does two things: first, it makes sure that you don’t accidentally lose all your hard work when your computer dies at midnight and you forgot to hit save all evening. Second, it also serves as a convenient way to roll back the show file if you mess up a sequence or the director lets you know they preferred last night’s panner movement better. 
 
 <!-- <aside> -->
-💡 After a week of 8 hour days, and then several weeks of running a show, this folder can get quite large. Once your show opens, consider either turning off auto save, or adjusting the frequency of how often it saves. This can be done in [General Preferences](#general).
+>[!TIP]
+>After a week of 8 hour days, and then several weeks of running a show, this folder can get quite large. Once your show opens, consider either turning off auto save, or adjusting the frequency of how often it saves. This can be done in [General Preferences](#general).
 
 <!-- </aside> -->
 
@@ -75,10 +75,8 @@ Elements fall under 1 of 3 categories, `Control`, `Audio`, and `External`. `Cont
 
 Selecting an element will populate the `Details` view with information about that element. All elements share three common tabs in the details view, `Basic`, `Actions`, and `Connections`. While some specifics might change between elements (like default actions that are automatically populated), the tabs and general behavior are all the same, and are described here.
 
-<aside>
-💡 You can switch between the tabs by pressing the numbers across the top of your keyboard; `1` will navigate to the Basic tab, `2` will navigate to Actions, `3` will go to Connections, and so forth (depending on how many extra tabs the element has in the Details view).
-
-</aside>
+>[!TIP]
+>You can switch between the tabs by pressing the numbers across the top of your keyboard; `1` will navigate to the Basic tab, `2` will navigate to Actions, `3` will go to Connections, and so forth (depending on how many extra tabs the element has in the Details view).
 
 ### Element Basics
 

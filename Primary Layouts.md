@@ -12,10 +12,8 @@ The `Cues` portion of the Basic Layout contains the list of cues, ordered to pro
 
 The Transport Controls are what are used to navigate the Cue Stack, providing controls to fire cues (the green Go button), control the playback status of the Cue Stack (Stop, Panic, Pause, and Resume), and navigate between cues (the double arrows on either side).  
 
-<aside>
-💡 In addition to being able to use the buttons across the top to control the cue list, Canvas provides several keyboard shortcuts to provide the same functionality. For example `Spacebar` will fire (or press `Go`) on the selected cue. Likewise, `Escape` will `Kill All` currently playing cues. For a full list of these shortcuts, look under the `Keyboard` section of the `Preferences` menu in Canvas.
-
-</aside>
+>[!TIP]
+>In addition to being able to use the buttons across the top to control the cue list, Canvas provides several keyboard shortcuts to provide the same functionality. For example `Spacebar` will fire (or press `Go`) on the selected cue. Likewise, `Escape` will `Kill All` currently playing cues. For a full list of these shortcuts, look under the `Keyboard` section of the `Preferences` menu in Canvas.
 
 ### Cue Stack
 

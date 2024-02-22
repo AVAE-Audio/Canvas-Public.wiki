@@ -11,7 +11,7 @@ The `Basic` tab provides general information specific to the element, such as na
 The `X` and `Y` values control where on the grid the element sits. It references from the middle of the element vertically and horizontally. 
 
 >[!NOTE]
-> After adding elements, you can drag to select them, then `right click` and ?choose from several options in the `Alignment` menu item to organize the workspace.
+> After adding elements, you can drag to select them, then `right click` and choose from several options in the `Alignment` menu item to organize the workspace.
 
 
 `Prod X` and `Prod Y` control the position of the element when in [Production View](). Likewise, `Prod W` and `Prod H` control the size of the element. Checking the box labeled `Show in Production` will add the element to production view, which can be useful for cleaning up the workspace or creating a simplified interface that only presents buttons to a user, and hides everything else that wouldn’t be needed during the run of show. 

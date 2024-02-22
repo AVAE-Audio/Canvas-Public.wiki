@@ -8,10 +8,8 @@ After creating a user, you are presented with [The Canvas Launcher](The%20Canvas
 
 The layout has two main sections: The Cue List (## Needs a backlink) and The Detail Section (## Needs a backlink). Before continuing, it is important to check that your `Audio Playback Device` is set correctly. Start by opening the preferences for your workspace; on Mac, click on `Canvas-Beta` in the menu bar, and then preferences. On Windows, it is under File → Preferences. On Linux, ##.
 
-<aside>
-💡 Alternatively, you can use the keyboard shortcuts `cmd+,` on Mac, `ctrl+,` on Windows, and `##` on Linux.
-
-</aside>
+>[!NOTE]
+>Alternatively, you can use the keyboard shortcuts `cmd+,` on Mac or `ctrl+,` on Windows.
 
 With the preferences window open, you now select the `Audio` tab, which presents you with the an overview of the entire system that will be used. It is important to note that Canvas abstracts the `Audio System` from the actual hardware that is used to play back the audio, since you can have several computers all working together on the same ‘system.’ For more information, see [Audio System](Basic%20View.md). For our purposes, click on the `Users` sub-tab on the top, which will let you select the audio interface to use. In the example below, the Focusrite 4i4 was used, and thus selected to be the `output device`. The `Input Device` can be left as whatever the default value was. 
 
@@ -25,10 +23,8 @@ After dragging the files onto the cue list, you’ll notice that you are present
 
 An important thing to understand about the cue list in Canvas is that you can select a different cue to edit than what is queued up to be the next cue fired (also known as the `playhead`). If that sounds confusing, don’t worry! It is explained more in ## and is typically more helpful when you have more than one person working on a Canvas Workspace. To simplify things, it is recommended that you select the lock icon in the bottom right of the Cue List (holding over the icon will reveal that it says `Lock Queued to Selected`). 
 
-<aside>
-💡 There is also an option for this in the `General` settings tab of the System Preferences page.
-
-</aside>
+>[!IMPORTANT]
+>There is also an option for this in the `General` settings tab of the System Preferences page.
 
 [[/images/QuickStart1/QS1_05.GIF]]
 
@@ -38,10 +34,8 @@ Now, you are ready to play your first cue in Canvas! Simply select your first cu
 
 So now that you’ve played your awesome cues, you’ve discovered it is too loud. The easiest way to adjust the level would be by adjusting the `Main Volume` slider in the `Mixer` tab for the selected cue. For more information on what other ways you can adjust volume, we recommend checking out ##Multitrack Element and ##Mixer. 
 
-<aside>
-💡 `Right clicking` on the slider will toggle between unity (+0.0 dB) and off (-inf dB) quickly.
-
-</aside>
+>[!TIP]
+>`Right clicking` on the slider will toggle between unity (+0.0 dB) and off (-inf dB) quickly.
 
 [[/images/QuickStart1/QS1_07.gif]]
 
@@ -53,10 +47,9 @@ To fade out the cue later on in the stack, start by duplicating the cue (accesse
 
 If you want to adjust how long the fade takes, select the cue you want to adjust and then go to the `Fades` tab at the bottom. Select the fade you want to adjust, and then type in your desired length in the box labeled `Full Duration`. 
 
-<aside>
-💡 The `Fades` tab can also be selected by simply pressing `5` on your keyboard.
+[!TIP]
+>The `Fades` tab can also be selected by simply pressing `5` on your keyboard.
 
-</aside>
 
 [[/images/QuickStart1/QS1_09.GIF]]
 
