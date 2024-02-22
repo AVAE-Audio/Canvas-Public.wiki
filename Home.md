@@ -6,7 +6,7 @@ We are currently in the Beta stage of development. During this stage the softwar
 
 ---
 
-# Quick Start Guide
+# Quick Start Guides
 
 Canvas is a robust and flexible software that can create complicated and powerful designs, but also excels at helping you get up and running quickly for several common tasks typically found in live playback situations. What follows is a walkthrough of three examples of common use cases to get you ready for your next show. Because this is designed simply to help you start a show file, explanations of concepts will be brief, so we encourage you to check out the rest of the documentation!
 
