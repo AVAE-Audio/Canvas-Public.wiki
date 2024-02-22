@@ -88,7 +88,7 @@ Selecting an element will populate the `Details` view with information about tha
 
 [Actions](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Actions%2045a86a9b1b08460182511723a90bf091.md)
 
-###´
+### Connections
 
 [Connections](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Connections%20bbbecded70df4f4489f1bccd156d892d.md)
 
