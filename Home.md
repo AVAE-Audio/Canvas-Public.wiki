@@ -61,6 +61,7 @@ The ``WorkspaceInfo.XML`` file is a simple file that Canvas uses to help keep tr
 # The Canvas Launcher
 
 [The Canvas Launcher](The%20Canvas%20Launcher) is the first window you see when you open Canvas. Check out more about it here! 
+
 [[images/CanvasLauncher/BlankLauncher.png]]
 
 ---
@@ -71,7 +72,7 @@ The ``WorkspaceInfo.XML`` file is a simple file that Canvas uses to help keep tr
 Elements are the core of what Canvas can do. Elements are what play back audio, manipulate control parameters or playback, and allow Canvas to communicate with other machines. Elements can be added to a workspace in a variety of ways. `Right clicking` on the workspace will reveal a menu with an `Add Element` option at the top, or the same menu can be found in the menu bar under `Elements`. Shortcuts can also be modified to create hotkeys for adding elements, which can be found and changed in the [Keyboard](#keyboard) section of the preferences page. 
 <!-- TODO: Preferences will probably get its own page, so this keybaord section link will need to be adjusted  -->
 
-Elements fall under 1 of 3 categories, `Control`, `Audio`, and `External`. `Control` elements are used to control various aspects of the workspace; things like creating triggers, generating XY values, or time-of-day triggers. `Audio` elements all manipulate audio in some way, such as playing back tracks or routing audio through a panner. `External` elements allow Canvas to interact with hardware and software outside of the Canvas workspace. This could be things like receiving MIDI control information from a keyboard controller, or sending timecode to a video playback device. When adding elements, you are presented with the 3 different categories first to help you navigate to your desired element quickly (rather than having to sift through all of them alphabetically. 
+Elements fall under 1 of 3 categories, `Control`, `Audio`, and `External`. `Control` elements are used to control various aspects of the workspace; things like creating triggers, generating XY values, or time-of-day triggers. `Audio` elements all manipulate audio in some way, such as playing back tracks or routing audio through a panner. `External` elements allow Canvas to interact with hardware and software outside of the Canvas workspace. This could be things like receiving MIDI control information from a keyboard controller, or sending timecode to a video playback device. When adding elements, you are presented with the 3 different categories first to help you navigate to your desired element quickly (rather than having to sift through all of them alphabetically).
 
 Selecting an element will populate the `Details` view with information about that element. All elements share three common tabs in the details view, `Basic`, `Actions`, and `Connections`. While some specifics might change between elements (like default actions that are automatically populated), the tabs and general behavior are all the same, and are described here.
 
@@ -80,7 +81,7 @@ Selecting an element will populate the `Details` view with information about tha
 
 ### Element Basics
 
-[Basics](Basics)
+[Basics](Elements%20-%20Basics)
 
 ### Actions
 
