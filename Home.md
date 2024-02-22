@@ -30,7 +30,7 @@ A `Canvas Workspace` is your show file, but consists of more than just that. Whe
 Currently, Canvas is locked to 24-Bit/48kHz .wav files; therefore, when files are brought into your Canvas Project they are copied into your `Audio Files` folder and converted to 24/48. *Should you have any additional servers online you will get options to upload to those as well or not.* 
 
 <aside>
-💡 If you can customize the render directory for your DAW, you can render your files directly into the `Audio Files Folder` and they will appear in The Palette. <!--It does not appear we can hyperlink within one of these asides, just FYI --> ⚠️ Be cautious of this.⚠️ If the files put directly into the folder are not 24/48 there will be a sample rate mismatch on playback
+💡 If you can customize the render directory for your DAW, you can render your files directly into the `Audio Files Folder` and they will appear in The Palette. <!--It does not appear we can hyperlink within one of these asides, just FYI ## MK: Interesting, good to know. It also looks like the aside doesn't do much much visually in Github so might be worth just removing (but keep the 💡) --> ⚠️ Be cautious of this.⚠️ If the files put directly into the folder are not 24/48 there will be a sample rate mismatch on playback
 
 </aside>
 
@@ -38,10 +38,10 @@ Currently, Canvas is locked to 24-Bit/48kHz .wav files; therefore, when files ar
 
 Canvas, by default, saves a copy of the project file every 5 minutes and keeps it in the `Backup Files` folder. This does two things: first, it makes sure that you don’t accidentally lose all your hard work when your computer dies at midnight and you forgot to hit save all evening. Second, it also serves as a convenient way to roll back the show file if you mess up a sequence or the director lets you know they preferred last night’s panner movement better. 
 
-<aside>
-💡 After a week of 8 hour days, and then several weeks of running a show, this folder can get quite large. Once your show opens, consider either turning off auto save, or adjusting the frequency of how often it saves. This can be done in `Preferences`.
+<!-- <aside> -->
+💡 After a week of 8 hour days, and then several weeks of running a show, this folder can get quite large. Once your show opens, consider either turning off auto save, or adjusting the frequency of how often it saves. This can be done in [General Preferences](#general).
 
-</aside>
+<!-- </aside> -->
 
 ## Image Files
 
