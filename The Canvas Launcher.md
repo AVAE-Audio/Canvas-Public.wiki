@@ -20,23 +20,24 @@ Once a user is selected, you are directed to the `Manage Workspaces` tab. This g
 
 ## Shared Workspaces
 
+[[images/CanvasLauncher/SharedWorkspaceAvailable.png]]
+
 Canvas is built around a server-client model. This serves as an effective way to let collaborators all work together at once, or to distribute an audio system throughout a venue that would be otherwise difficult to make a cohesive design in, for example. The `Shared Workspaces` section automatically discovers any other instances of Canvas running on the local network. 
 
-<aside>˝
-💡 If you are going to remotely connect to a workspace on another computer, it is *highly* recommended that you use a wired connection.
+<!-- <aside> -->
+💡 If you aren’t seeing a workspace that you think you should, we suggest adjusting the service order of your networks, or turning off/unplugging other networks until you find the network with the workspace you want to connect to, and then setting that as the highest priority network. To figure out how to do this, [see here for Macs](https://support.apple.com/guide/mac-help/change-order-network-services-mac-mchlp2711/mac), [here for Windows 10](https://www.windowscentral.com/how-change-priority-order-network-adapters-windows-10), and [here for Windows 11](https://answers.microsoft.com/en-us/windows/forum/all/how-to-set-the-priorty-of-different-network/ae709262-f00c-4341-b87e-65d3a41ae3b3).
 
-</aside>
+<!-- QUESTION: Do we need to bother providing anything for Linux? If they're smart enough to make Linux work, they're smart enough to figure out a network service order.... -->
+
+<!-- </aside> -->
 
 <aside>
-💡 If you aren’t seeing a workspace that you think you should, we suggest adjusting the service order of your networks, or turning off/unplugging other networks until you find the network with the workspace you want to connect to, and then setting that as the highest priority network. To know how to do this, [see here for Macs](https://support.apple.com/guide/mac-help/change-order-network-services-mac-mchlp2711/mac), [here for Windows](https://www.windowscentral.com/how-change-priority-order-network-adapters-windows-10), ## for Linux (do we even provide this section here?)
-
+💡 If you are going to remotely connect to a workspace on another computer, it is *highly* recommended that you use a wired connection. 
 </aside>
-
-[[/images/CanvasLauncher/Screen_Shot_2023-07-12_at_2.32.52_PM.png]]
 
 After selecting the workspace you want to connect to, you are presented with three options, `Launch as Client`, `New Additional`, and `Open Additional`. 
 
-[[/images/CanvasLauncher/Screen_Shot_2023-07-12_at_2.46.17_PM.png]]
+[[images/CanvasLauncher/SharedWorkspaceOptions.png]]
 
 ### Launch as Client
 
