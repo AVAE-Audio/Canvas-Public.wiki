@@ -2,7 +2,7 @@
 
 The `Basic Layout` is an excellent starting point for simple, cue based shows. It consists of two different views: [Cues]() and [Details]() 
 
-[[/images/PrimaryLayouts/Screen_Shot_2023-07-25_at_9.57.08_PM.png]]
+[[/images/PrimaryLayouts/BasicLayout.png]]
 
 ## Cues
 
@@ -23,7 +23,7 @@ The Cue Stack contains the cues themselves, and serves several function. It prov
 
 # Advanced Layout
 
-[[/images/PrimaryLayouts/Untitled.png]]
+[[/images/PrimaryLayouts/AdvancedLayout.png]]
 
 Welcome to the Advanced Layout!! This is Canvas’s primary viewport. By default we include (from top to bottom, left to right) [Element List](), [Canvas List](), [The Canvas](), [Details](), [The Cues](), [The Palette](). 
 

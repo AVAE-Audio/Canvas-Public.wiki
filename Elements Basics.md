@@ -14,7 +14,7 @@ The `X` and `Y` values control where on the grid the element sits. It references
 > After adding elements, you can drag to select them, then `right click` and choose from several options in the `Alignment` menu item to organize the workspace.
 
 
-`Prod X` and `Prod Y` control the position of the element when in [Production View](). Likewise, `Prod W` and `Prod H` control the size of the element. Checking the box labeled `Show in Production` will add the element to production view, which can be useful for cleaning up the workspace or creating a simplified interface that only presents buttons to a user, and hides everything else that wouldn’t be needed during the run of show. 
+`Prod X` and `Prod Y` control the position of the element when in [Production Mode](). Likewise, `Prod W` and `Prod H` control the size of the element. Checking the box labeled `Show in Production` will add the element to production view, which can be useful for cleaning up the workspace or creating a simplified interface that only presents buttons to a user, and hides everything else that wouldn’t be needed during the run of show. 
 
 `Hidden` will change the visibility of the element on the Canvas. It still exists, and will function normally, but won’t be shown on the Canvas workspace. Hiding the element will also change the text of the name of the element in the Element List to dark to show that it is hidden. 
 

@@ -1,3 +1,5 @@
+[[/images/Preferences/TemplatePreferences.png]]
+
 Canvas allows for the creation of templates that will let you create an element with different default values that you want to reuse throughout a workspace (or a different project entirely). Templates can be created for any element in Canvas; after they have been created you can see the full list in the `Templates` section of the preferences window. If you have created an element already in a workspace that you want to use as a template, you can simply right click on the element and select `Save As Template` (note that it will be saved with whatever the name of the element is). If you prefer to create the element ahead of time, you can manually create the template with the `+` button in the preferences window. Selecting one of the templates will reveal all the options that you would otherwise see when selecting an element. This allows you to adjust any of the parameters after the element has been added to the template list. 
 
 Clicking the folder icon (with a template selected) will also let you export a template to be shared with another workspace. 
