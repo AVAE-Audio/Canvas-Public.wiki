@@ -1,6 +1,6 @@
 The `Basic` tab provides general information specific to the element, such as naming, and its location in the workspace. 
 
-[[/images/Elements/Screen_Shot_2023-09-01_at_10.20.10_AM.png]]
+[[/images/Elements/ElementsBasicOverview.png]]
 
 ## Naming
 

@@ -1,6 +1,6 @@
 Connections are a way of passing information between elements, whether that be audio or control information. 
 
-[[/images/Elements/Screen_Shot_2023-09-05_at_9.46.25_AM.png]]
+[[/images/Elements/ElementsConnectionOverview.png]]
 
 # Audio vs. Control Connections
 
@@ -10,9 +10,11 @@ Before explaining how to create connections, it is important to distinguish betw
 
 The first type of connections are audio connections, which are used to route audio between elements. The connection itself doesn’t contain any routing or level information; it simply serves as a way to let the elements know they need to pass audio between each other (routing, level, and crosspoint information is set in the ##backlink needed## `Mixer` tab of the corresponding elements). 
 
+<!-- TODO: Gotta back link this to the mixer section eventually -->
+
 Audio connections are denoted by the blue squares in the header of the element in the Canvas view, as shown here.
 
-[[/images/Elements/Screen_Shot_2023-09-04_at_11.12.46_AM.png]]
+[[/images/Elements/ElementsConnectionAudio.png]]
 
 Audio connections can only be connected with other audio connections; you can’t pass audio information into a ‘fire’ port on a trigger, for example (the reverse is also true; you can’t pass an XYZ(s) value into an audio mixer because control connections only connect with other control ports). 
 
@@ -22,11 +24,11 @@ Control connections are the second type of connection, which are used to pass no
 
 Control connections are denoted by the grey circles below the header of the element in Canvas view, as shown here. 
 
-[[/images/Elements/Screen_Shot_2023-09-04_at_11.27.42_AM.png]]
+[[/images/Elements/ElementsConnectionControl.png]]
 
 # Creating connections
 
-Connections can be created in a variety of ways. The most straightforward way is by clicking on an output port (on the right side of the element) and then click on the input port you want it to connect to. When you hover over a port, it will turn purple with a pulsating red circle to let you know what you will select if you click. After clicking, when you hover over the second port you want to connect to, it too will turn purple, but will only start to pulsate blue when it is over a port that can recieve the connection you are trying to make (clicking first on and audio port then trying to wire it to a control port, for example, would not show a pulsating blue circle because you can’t route audio information to a control port). Clicking will close the connection, and a line will appear between the two ports you just selected (in the case of audio connections, the line will default to blue to help differentiate between the two). 
+Connections can be created in a variety of ways. The most straightforward way is by clicking on an output port (on the right side of the element) and then click on the input port you want it to connect to. When you hover over a port, it will turn purple with a pulsating red circle to let you know what you will select if you click. After clicking, when you hover over the second port you want to connect to, it too will turn purple, but will only start to pulsate blue when it is over a port that can recieve the connection you are trying to make (clicking first on an audio port then trying to wire it to a control port, for example, would not show a pulsating blue circle because you can’t route audio information to a control port). Clicking will close the connection, and a line will appear between the two ports you just selected (in the case of audio connections, the line will default to blue to help differentiate between the two). 
 
 >[!NOTE]
 >By default, connection lines are curved. If you prefer, you can change them to be straight lines in the `General` tab of preferences
@@ -54,7 +56,7 @@ Flags are created automatically when an element connects to an element on a diff
 
 # Connection Options
 
-[[/images/Elements/Screen_Shot_2023-09-05_at_9.27.42_AM.png]]
+[[/images/Elements/ElementsConnectionOptions.png]]
 
 The options for connections are located by pressing the connection dot for the appropriate connection or selecting the connection in the Connections tab. The top row contains the name and index of the input and output ports that are connected. In this case, `Slider(0) -> XY(1)` is showing that the first output of a Slider element is connected to the second input of an XY element (the index is 0-based). The names will update automatically as you rename elements to more logically labeled names. 
 

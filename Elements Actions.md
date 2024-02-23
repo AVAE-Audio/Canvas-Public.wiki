@@ -1,6 +1,6 @@
 Actions are ways of generating information that can be shared between elements. They can be as simple as a trigger saying ‘this element was fired’ to starting several paths and fades all simultaneously. 
 
-[[/images/Elements/Screen_Shot_2023-08-12_at_4.25.46_PM.png]]
+[[/images/Elements/ElementsActionOverview.png]]
 
 # Overview
 
@@ -27,13 +27,3 @@ The true power in actions comes in being able to link several smaller items toge
 # Connecting Actions
 
 Action information is passed through `control connections`. Information on this can be found in the page on [Connections](Elements-Connections). 
-
-<!-- Do we need the next sections? Looking at the Notion it seems like they were either going to become enormous and unwieldy or just not useful. I am so happy to be wrong and need to read through the section above to see what might be missing, but just a question before we go through the work of moving those sections over to here. -->
-
-<!-- # Available Actions
-
-[Table of Available Actions](Actions%2045a86a9b1b08460182511723a90bf091/Table%20of%20Available%20Actions%2004149f482ea54f69abb09f8e241ef1c4.md)
-
-# Default Actions
-
-[Table of Default Actions](Actions%2045a86a9b1b08460182511723a90bf091/Table%20of%20Default%20Actions%20f4e111508e534f79a676f11a9636a1fd.md) -->

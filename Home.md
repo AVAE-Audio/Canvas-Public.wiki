@@ -81,6 +81,8 @@ Start by learning more about [Element Basics](Elements-Basics) that are shared a
 * [Actions](Elements-Actions)
 * [Connections](Elements-Connections)
 
+<!-- TODO: Should probably put the Mixer (and maybe fade?) tabs here since multiple elements reference them.  -->
+
 ## List of Elements
 
 | Control | Audio | External |
