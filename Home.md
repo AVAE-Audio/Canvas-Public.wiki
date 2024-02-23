@@ -169,12 +169,3 @@ The `Keyboard` section allows you to adjust any of the hotkeys that are built in
 
 # Globals
 
-<!-- ---
-
-- Previous things
-    
-    # Canvas Features
-    
-    [Canvas Features](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Canvas%20Features%20458051b081444521addeb6aaa41f9755.csv)
-    
-    [List of Elements](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/List%20of%20Elements%20e01ac55c367c41d792117adb00ccfc99.csv) -->
