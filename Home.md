@@ -60,6 +60,9 @@ The ``WorkspaceInfo.XML`` file is a simple file that Canvas uses to help keep tr
 
 [[images/CanvasLauncher/BlankLauncher.png]]
 
+>[!Tip]
+> As you start to explore canvas, be on the lookout for little information symbols ℹ throughout the program, typically in the lower corners of different views. Clicking these symbols will give you a breif overview of what that view/element/option does, and can be useful when orienting yourself to Canvas for the first time. 
+
 ---
 
 
