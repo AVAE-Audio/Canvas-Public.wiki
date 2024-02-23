@@ -70,6 +70,28 @@
 
 </details>
 
-<!-- <details><summary> Preferences </summary>
+<details><summary> Preferences </summary>
 
-</details> -->
+* [Audio System](Preferences-Audio)
+* [User System](Preferences-User)
+    <details><summary> External Preferences </summary>
+    
+    * [Network](Preferences-Network)
+    * [OSC](Preferences-OSC)
+    * [MIDI](Preferences-MIDI)
+    * [Timecode](Preferences-Timecode)
+    * [Ableton Link](Preferences-Ableton-Link)
+
+    </details>
+
+    <details><summary> Internal Preferences </summary>
+    
+    * [Users](Preferences-Users)
+    * [States](Preferences-States)
+    * [Templates](Preferences-Templates)
+    * [Playheads](Preferences-Playheads)
+    * [Plugins](Preferences-Plugins)
+
+    </details>
+
+</details>

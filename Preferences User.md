@@ -1,0 +1,7 @@
+The User System is where you control how an Audio System connects to a User’s audio interface. 
+
+[[/images/Preferences/Screen_Shot_2023-07-29_at_6.51.18_PM.png]]
+
+The first dropdown you are presented with is where you select which Audio System you want to connect to (note that you can only select one at a time, so be sure to keep that in mind when setting up your Audio Systems). The Input/Output Device drop-downs will list all available audio interfaces on your computer. Note that Canvas (currently) operates at a sample rate of 48K, so it will force your interface to run at that sample rate as well, other wise you will get sound that is sped up/slowed down depending on what your sample rate is at. 
+
+Below is a crosspoint matrix with inputs from the Audio System across the left, and physical outputs across the top. There is no level control involved here, only patching. This can be used in a variety of ways, but a common scenario would be for pre-programming. If your system has a large number of outputs, but you are at your hotel room or otherwise not at the venue and want to hear what you are doing, you can set up your audio system as big as you need, and then ‘mix down’ all of the system outputs to two outputs and connect a pair of headphones, for example.

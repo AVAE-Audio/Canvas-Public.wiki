@@ -132,11 +132,8 @@ The `General` preferences sets workspace behavior that is stored and carried ove
 
 ## Audio
 
-One of the powerful features of Canvas is its ability to run a distributed audio system across several computers, while all being able to be controlled and edited from one central place. It does this by abstracting out the `Audio System` from the `User System`. Think of the Audio Systems as virtual systems that reside within Canvas to create logical systems (side rooms, front fills, etc.) where User Systems are linked with physical computers (users) connected to an audio interface. 
-
-[Audio System]()
-
-[User System]()
+One of the powerful features of Canvas is its ability to run a distributed audio system across several computers, while all being able to be controlled and edited from one central place. It does this by abstracting out the [Audio System](Preferences-Audio) from the [User System](Preferences-User). Think of the Audio Systems as virtual systems that reside within Canvas to create logical systems (side rooms, front fills, etc.) where User Systems are linked with physical computers (users) connected to an audio interface. 
+<!-- I am tempted to pull User Systems from being it's own page since it is so short -->
 
 In summary, there are several steps that audio will take after leaving the final element in a workspace. It can be helpful to think of the signal flow in this order: The element connects to an Audio System (or its subsystem) which is patched to a User System, which interfaces with the physical output on the computer running Canvas. 
 
@@ -146,12 +143,12 @@ The `Keyboard` section allows you to adjust any of the hotkeys that are built in
 
 ## Aditional Preferences Menu Information
 
-| External Connections | Internal Preferences |
+| External Preferences | Internal Preferences |
 | --- | --- |
-| [Network]() | [Users]() |
-| [OSC]() | [States]() |
-| [MIDI]() | [Templates]() |
-| [Timecode]() | [Playheads]() |
+| [Network](Preferences-Network) | [Users]() |
+| [OSC](Preferences-OSC) | [States]() |
+| [MIDI](Preferences-MIDI) | [Templates](Preferences-Templates) |
+| [Timecode](Preferences-Timecode) | [Playheads](Preferences-Playheads) |
 | [Ableton Link]() | [Plugins]() |
 
 # Server/Client
@@ -168,7 +165,7 @@ The `Keyboard` section allows you to adjust any of the hotkeys that are built in
 
 # States
 
-##Should include something about these in the ‘Actions’ page 
+<!-- Should include something about these in the ‘Actions’ page  -->
 
 # Globals
 
