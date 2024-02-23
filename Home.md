@@ -30,19 +30,15 @@ A `Canvas Workspace` is your show file, but consists of more than just that. Whe
 Currently, Canvas is locked to 24-Bit/48kHz .wav files; therefore, when files are brought into your Canvas Project they are copied into your `Audio Files` folder and converted to 24/48. *Should you have any additional servers online you will get options to upload to those as well or not.* 
 
 >[!CAUTION]
->If you can customize the render directory for your DAW, you can render your files directly into the `Audio Files Folder` and they will appear in The Palette. <!--It does not appear we can hyperlink within one of these asides, just FYI ## MK: Interesting, good to know. It also looks like the aside doesn't do much much visually in Github so might be worth just removing (but keep the 💡) --> ⚠️Be cautious of this⚠️ If the files put directly into the folder are not 24/48 there will be a sample rate mismatch on playback
-<!-- TODO: If we end up ditching asides, then we should link 'The Palette' -->
+>If you can customize the render directory for your DAW, you can render your files directly into the `Audio Files Folder` and they will appear in [The Palette](). ⚠️Be cautious of this⚠️ If the files put directly into the folder are not 24/48 there will be a sample rate mismatch on playback
 
 
 ## Backup Files
 
 Canvas, by default, saves a copy of the project file every 5 minutes and keeps it in the `Backup Files` folder. This does two things: first, it makes sure that you don’t accidentally lose all your hard work when your computer dies at midnight and you forgot to hit save all evening. Second, it also serves as a convenient way to roll back the show file if you mess up a sequence or the director lets you know they preferred last night’s panner movement better. 
 
-<!-- <aside> -->
 >[!TIP]
 >After a week of 8 hour days, and then several weeks of running a show, this folder can get quite large. Once your show opens, consider either turning off auto save, or adjusting the frequency of how often it saves. This can be done in [General Preferences](#general).
-
-<!-- </aside> -->
 
 ## Image Files
 
@@ -70,7 +66,6 @@ The ``WorkspaceInfo.XML`` file is a simple file that Canvas uses to help keep tr
 # Elements
 
 Elements are the core of what Canvas can do. Elements are what play back audio, manipulate control parameters or playback, and allow Canvas to communicate with other machines. Elements can be added to a workspace in a variety of ways. `Right clicking` on the workspace will reveal a menu with an `Add Element` option at the top, or the same menu can be found in the menu bar under `Elements`. Shortcuts can also be modified to create hotkeys for adding elements, which can be found and changed in the [Keyboard](#keyboard) section of the preferences page. 
-<!-- TODO: Preferences will probably get its own page, so this keybaord section link will need to be adjusted  -->
 
 Elements fall under 1 of 3 categories, `Control`, `Audio`, and `External`. `Control` elements are used to control various aspects of the workspace; things like creating triggers, generating XY values, or time-of-day triggers. `Audio` elements all manipulate audio in some way, such as playing back tracks or routing audio through a panner. `External` elements allow Canvas to interact with hardware and software outside of the Canvas workspace. This could be things like receiving MIDI control information from a keyboard controller, or sending timecode to a video playback device. When adding elements, you are presented with the 3 different categories first to help you navigate to your desired element quickly (rather than having to sift through all of them alphabetically).
 
