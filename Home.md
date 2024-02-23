@@ -75,8 +75,8 @@ Selecting an element will populate the `Details` view with information about tha
 >You can switch between the tabs by pressing the numbers across the top of your keyboard; `1` will navigate to the Basic tab, `2` will navigate to Actions, `3` will go to Connections, and so forth (depending on how many extra tabs the element has in the Details view).
 
 Start by learning more about [Element Basics](Elements-Basics) that are shared across all elements and the two major factors that make Canvas work like it does: 
-* [Actions]()
-* [Connections]()
+* [Actions](Elements-Actions)
+* [Connections](Elements-Connections)
 
 ## List of Elements
 

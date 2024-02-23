@@ -23,8 +23,8 @@
 <details><summary> Elements </summary>
 
 * [Element Basics](Elements%20-%20Basics)
-* [Actions]()
-* [Connections]()
+* [Actions](Elements-Actions)
+* [Connections](Elements-Connections)
     <details><summary>Control Elements</summary>
 
     * [Meta]()
