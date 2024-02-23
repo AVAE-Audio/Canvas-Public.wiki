@@ -2,7 +2,7 @@
 
 The MIDI Preferences page allows you to select the MIDI interfaces that your Canvas workspace will listen to and transmit down. 
 
-[[/images/Preferences/Screen_Shot_2023-08-19_at_4.41.19_PM.png]]
+[[/images/Preferences/MIDIPreferences.png]]
 
 # MIDI Options
 

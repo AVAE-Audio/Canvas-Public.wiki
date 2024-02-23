@@ -1,6 +1,6 @@
 Canvas features a robust set of features for working with the Open Sound Control (OSC) networking protocol. It is a convenient way for computers to talk with each when connected over the same network, and allows Canvas to talk with other programs or pieces of hardware without additional connections or overhead. 
 
-[[/images/Preferences/Screen_Shot_2023-08-14_at_9.15.56_PM.png]]
+[[images/Preferences/OSCPreferences.png]]
 
 # Inputs
 

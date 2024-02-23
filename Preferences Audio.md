@@ -2,7 +2,7 @@ The Audio Systems that you create are what are visible to the elements inside of
 
 A quick word on vocabulary: Canvas supports both audio input from live sources (i.e. a microphone) as well as audio output. You’ll notice across the top of the screen a radio button for selecting between `Input` and `Output`, but then `Inputs` and `Outputs` text fields below that as well. The radio buttons can be thought of as the input and output ‘systems’ , so the `Inputs` and `Outputs` text fields apply equally to the input ‘system’ as it does the output ‘system.’ While the words are the same, they refer to different things in this context. When talking about the systems, an explicit distinction will be made; otherwise they refer to the I/O of the system. 
 
-[[/images/Preferences/Screen_Shot_2023-07-27_at_11.18.28_PM.png]]
+[[images/Preferences/Audio/PreferencesAudioSystem.png]]
 
 # Inputs And Outputs
 
