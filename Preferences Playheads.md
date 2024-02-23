@@ -1,4 +1,4 @@
-[[/images/Preferences/Playheadpreferences.png]]
+[[/images/Preferences/PlayheadPreferences.png]]
 
 Canvas allows for several playheads to be used simultaneously, meaning that different users can be controlling different parts of a cue list at the same time or it can accept input from different devices to control separate elements of the same workspace. The `Playheads` section is where this is set up. By default, you have one `Primary Playhead` but more can be created with the `+` button on the bottom right. 
 
