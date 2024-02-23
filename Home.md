@@ -87,8 +87,8 @@ Start by learning more about [Element Basics](Elements-Basics) that are shared a
 
 | Control | Audio | External |
 | --- | --- | --- |
-| [Meta]() | [Multi-Track]() | [Timecode Generator]() |
-| [Group]() | [Plugin]() | [Netowrk]() |
+| [Meta](Elements-Control-Meta) | [Multi-Track]() | [Timecode Generator]() |
+| [Group]() | [Plugin]() | [Network]() |
 | [State]() | [Single-Track]() | [OSC]() |
 | [Clock]() | [Delay]() | [Ableton Link]() |
 | [Trigger]() | [Panner]() | [MIDI]() |
