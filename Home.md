@@ -132,8 +132,7 @@ The `General` preferences sets workspace behavior that is stored and carried ove
 
 ## Audio
 
-One of the powerful features of Canvas is its ability to run a distributed audio system across several computers, while all being able to be controlled and edited from one central place. It does this by abstracting out the [Audio System](Preferences-Audio) from the [User System](Preferences-User). Think of the Audio Systems as virtual systems that reside within Canvas to create logical systems (side rooms, front fills, etc.) where User Systems are linked with physical computers (users) connected to an audio interface. 
-<!-- I am tempted to pull User Systems from being it's own page since it is so short -->
+One of the powerful features of Canvas is its ability to run a distributed audio system across several computers, while all being able to be controlled and edited from one central place. It does this by abstracting out the [Audio System](Preferences-Audio) from the [User System](Preferences-Audio#user-systems). Think of the Audio Systems as virtual systems that reside within Canvas to create logical systems (side rooms, front fills, etc.) where User Systems are linked with physical computers (users) connected to an audio interface. 
 
 In summary, there are several steps that audio will take after leaving the final element in a workspace. It can be helpful to think of the signal flow in this order: The element connects to an Audio System (or its subsystem) which is patched to a User System, which interfaces with the physical output on the computer running Canvas. 
 

@@ -1,4 +1,4 @@
-The Audio Systems that you create are what are visible to the elements inside of Canvas. When connecting elements to an audio system, you are only presented with what is visible on this screen. Routing to a physical output happens in the [User System](Preferences-User) tab. 
+The Audio Systems that you create are what are visible to the elements inside of Canvas. When connecting elements to an audio system, you are only presented with what is visible on this screen. Routing to a physical output happens in the [User System](#user-systems) tab. 
 
 A quick word on vocabulary: Canvas supports both audio input from live sources (i.e. a microphone) as well as audio output. You’ll notice across the top of the screen a radio button for selecting between `Input` and `Output`, but then `Inputs` and `Outputs` text fields below that as well. The radio buttons can be thought of as the input and output ‘systems’ , so the `Inputs` and `Outputs` text fields apply equally to the input ‘system’ as it does the output ‘system.’ While the words are the same, they refer to different things in this context. When talking about the systems, an explicit distinction will be made; otherwise they refer to the I/O of the system. 
 
@@ -28,6 +28,16 @@ After you have created the subsystems, they appear in the connection menu for th
 [[/images/Preferences/Screen_Shot_2023-07-27_at_11.58.05_PM.png]]
 
 Additional sub-systems are created by selecting the system you want to create a subsystem for, then clicking the `+` button on the bottom right of that pane. An element can connect to multiple subsystems at one time if needed. 
+
+# User Systems
+
+The User System is where you control how an Audio System connects to a User’s audio interface. 
+
+The first dropdown you are presented with is where you select which Audio System you want to connect to (note that you can only select one at a time, so be sure to keep that in mind when setting up your Audio Systems). The Input/Output Device drop-downs will list all available audio interfaces on your computer. Note that Canvas operates at a sample rate of 48K, so it will force your interface to run at that sample rate as well, other wise you will get sound that is sped up/slowed down depending on what the interface's sample rate is at. 
+
+Below is a crosspoint matrix with inputs from the Audio System across the left, and physical outputs across the top. There is no level control involved here, only patching. This can be used in a variety of ways, but a common scenario would be for pre-programming. If your system has a large number of outputs, but you are at your hotel room or otherwise not at the venue and want to hear what you are doing, you can set up your audio system as big as you need, and then ‘mix down’ all of the system outputs to two outputs and connect a pair of headphones, for example.
+
+[[images/Preferences/Audio/PreferencesAudioUserSystem.png]]
 
 # Multi-system systems
 
