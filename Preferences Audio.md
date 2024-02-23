@@ -19,13 +19,13 @@ Because this is a virtual system, not tied to any physical outputs, it is worth 
 
 Depending on on your system, it can become large and difficult to navigate quickly (Dante Virtual Soundcard, for example, allows for up to 64 outputs on one interface). This highlights the value of subsystems.
 
-[[/images/Preferences/Screen_Shot_2023-07-27_at_11.46.45_PM.png]]
+[[images/Preferences/Audio/PreferencesAudioSubsystem.png]]
 
 Subsystems are a way of logically grouping outputs together in whatever way you see fit. You control the number of channels of the subsystem in the text field at the top of the page, and then route the channels of the subsystem to the main system via the crosspoints below (note: there is no way to control level on this screen, it is simply a yes/no toggle).
 
 After you have created the subsystems, they appear in the connection menu for the elements just as any other system, but in a clearer, more direct way. Below is an example of what an element would see if you created a ‘Mains’ and ‘Surrounds’ subsystem as part of the ‘Main System'. By using subsystems, you don’t have to keep track of which output of your system went to which speaker; using logical names means one less thing to keep track of, thereby speeding up the design process. 
 
-[[/images/Preferences/Screen_Shot_2023-07-27_at_11.58.05_PM.png]]
+[[images/Preferences/Audio/PreferencesAudioSubsystemSelect.png]]
 
 Additional sub-systems are created by selecting the system you want to create a subsystem for, then clicking the `+` button on the bottom right of that pane. An element can connect to multiple subsystems at one time if needed. 
 
@@ -43,7 +43,7 @@ Below is a crosspoint matrix with inputs from the Audio System across the left, 
 
 Creating additional systems is a great way to approach making a distributed audio system across several computers all running the same Canvas workspace. They behave in much the same way that has been described until now - you select the number of channels that should be presented to the elements (inputs), the number of channels that are presented to the interface (outputs), and then do any crosspoint routing. They appear to and are selected from elements the same way as the original system or any of its subsystems, and can even contain their own subsystems. They simply serve as an additional tool to create logical groupings of outputs that will make your design and workspace easier to follow. 
 
-This is explained more in [User System](Preferences-User), but it is worth mentioning here that Users are only able to connect to one ‘system’ at a time. Thus, if you are only running a single instance of Canvas as part of your overall sound system, any ‘subsystem’ type of organization (ie grouping channels 1-4 and 5-10 of a system) needs to happen through the subsystems, not as a additional systems. While there may not be any differences in what the element sees, setting up outputs that all live on the same sound card (like the surrounds in the example above) through different systems would prohibit the user from actually being able to connect that system to their physical outputs. 
+As is explained in [User System](#user-systems), Users are only able to connect to one ‘system’ at a time. Thus, if you are only running a single instance of Canvas as part of your overall sound system, any ‘subsystem’ type of organization (ie grouping channels 1-4 and 5-10 of a system) needs to happen through the subsystems, not as a additional systems. While there may not be any differences in what the element sees, setting up outputs that all live on the same sound card (like the surrounds in the example above) through different systems would prohibit the user from actually being able to connect that system to their physical outputs. 
 
 >[!NOTE]
 >Using multi system workspaces is often used in conjunction with several computers all running Canvas together on the same network. For more information about this process, check out [Server/Client]()
