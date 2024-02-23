@@ -56,7 +56,7 @@ The ``WorkspaceInfo.XML`` file is a simple file that Canvas uses to help keep tr
 
 # The Canvas Launcher
 
-[The Canvas Launcher](The%20Canvas%20Launcher) is the first window you see when you open Canvas. Check out more about it here! 
+[The Canvas Launcher](Canvas-Launcher) is the first window you see when you open Canvas. Check out more about it here! 
 
 [[images/CanvasLauncher/BlankLauncher.png]]
 
@@ -74,7 +74,7 @@ Selecting an element will populate the `Details` view with information about tha
 >[!TIP]
 >You can switch between the tabs by pressing the numbers across the top of your keyboard; `1` will navigate to the Basic tab, `2` will navigate to Actions, `3` will go to Connections, and so forth (depending on how many extra tabs the element has in the Details view).
 
-Start by learning more about [Element Basics](Elements%20-%20Basics) that are shared across all elements and the two major factors that make Canvas work like it does: 
+Start by learning more about [Element Basics](Elements-Basics) that are shared across all elements and the two major factors that make Canvas work like it does: 
 * [Actions]()
 * [Connections]()
 
@@ -98,7 +98,7 @@ Start by learning more about [Element Basics](Elements%20-%20Basics) that are sh
 
 # Layouts
 
-Canvas’ interface is built around windows that each provide specific functionality. Each window can be resized, adjusted, and manipulated in a variety of ways. For many, this provides the flexibility needed to craft their interface to the specific needs of their particular production. For others, getting up and running quickly is of more importance. To this end, Canvas includes two ‘primary’ layouts, `Basic` and `Advanced`. [Start by checking out a brief overview of the primary layouts](Primary%20Layouts) before continuing on to a more in-depth discussion of the possibilities that Canvas’ layout system provides. 
+Canvas’ interface is built around windows that each provide specific functionality. Each window can be resized, adjusted, and manipulated in a variety of ways. For many, this provides the flexibility needed to craft their interface to the specific needs of their particular production. For others, getting up and running quickly is of more importance. To this end, Canvas includes two ‘primary’ layouts, `Basic` and `Advanced`. [Start by checking out a brief overview of the primary layouts](Layouts-Primary) before continuing on to a more in-depth discussion of the possibilities that Canvas’ layout system provides. 
 
 ## Working With Layouts
 
@@ -134,9 +134,9 @@ The `General` preferences sets workspace behavior that is stored and carried ove
 
 One of the powerful features of Canvas is its ability to run a distributed audio system across several computers, while all being able to be controlled and edited from one central place. It does this by abstracting out the `Audio System` from the `User System`. Think of the Audio Systems as virtual systems that reside within Canvas to create logical systems (side rooms, front fills, etc.) where User Systems are linked with physical computers (users) connected to an audio interface. 
 
-[Audio System](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Audio%20System%2036c70b0249f54697b32b7b2e7c2ddc6d.md)
+[Audio System]()
 
-[User System](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/User%20System%20472dbec90d4641d5be8a54f238bf3c7e.md)
+[User System]()
 
 In summary, there are several steps that audio will take after leaving the final element in a workspace. It can be helpful to think of the signal flow in this order: The element connects to an Audio System (or its subsystem) which is patched to a User System, which interfaces with the physical output on the computer running Canvas. 
 
@@ -172,7 +172,7 @@ The `Keyboard` section allows you to adjust any of the hotkeys that are built in
 
 # Globals
 
----
+<!-- ---
 
 - Previous things
     
@@ -180,4 +180,4 @@ The `Keyboard` section allows you to adjust any of the hotkeys that are built in
     
     [Canvas Features](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/Canvas%20Features%20458051b081444521addeb6aaa41f9755.csv)
     
-    [List of Elements](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/List%20of%20Elements%20e01ac55c367c41d792117adb00ccfc99.csv)
+    [List of Elements](Canvas%20V%202%200%20Documentation%203ff38d9313494aa7b72aef1d0bc7f45e/List%20of%20Elements%20e01ac55c367c41d792117adb00ccfc99.csv) -->

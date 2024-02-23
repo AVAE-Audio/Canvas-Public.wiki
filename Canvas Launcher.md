@@ -16,8 +16,7 @@ There are three buttons to conduct primary functions in the window.
 
 After creating or opening a workspace, you are prompted to select (or create) a `User`. The user is how you can identify which computer on a network is which, as well as serves a way to save preferences such as dark/light mode, or if you prefer to scroll to zoom. 
 
-Once a user is selected, you are directed to the `Manage Workspaces` tab. This gives you an overview of all the information about your workspace, such as where files will be stored and showing you any users connected to your system. It is also where you select which of the two [Primary Layouts](Primary%20Layouts) you want to use, ``Basic`` or ``Advanced``. Selecting one of those options is not permamnent; you can adjust your layout at any time (see [Layouts](https://github.com/christopherbaine/Canvas-Public/wiki#layouts) for more details) this just serves as a way to quickly get started. 
-<!-- TODO: There should be a way to reference the section directly, and not through a URL link I would think, maybe not -->
+Once a user is selected, you are directed to the `Manage Workspaces` tab. This gives you an overview of all the information about your workspace, such as where files will be stored and showing you any users connected to your system. It is also where you select which of the two [Primary Layouts](Layouts-Primary) you want to use, ``Basic`` or ``Advanced``. Selecting one of those options is not permamnent; you can adjust your layout at any time (see [Layouts](Home/#layouts) for more details) this just serves as a way to quickly get started. 
 
 ## Shared Workspaces
 
