@@ -88,14 +88,14 @@ Start by learning more about [Element Basics](Elements-Basics) that are shared a
 | Control | Audio | External |
 | --- | --- | --- |
 | [Meta](Elements-Control-Meta) | [Multi-Track]() | [Timecode Generator]() |
-| [Group]() | [Plugin]() | [Network]() |
-| [State]() | [Single-Track]() | [OSC]() |
-| [Clock]() | [Delay]() | [Ableton Link]() |
-| [Trigger]() | [Panner]() | [MIDI]() |
-| [Logic]() | [Noise]() | [Timecode Trigger]() |
-| [XY]() | [Mixer]() |
-| [A/B Switcher]() | |
-| [Slider]() | |
+| [Group](Elements-Control-Group) | [Plugin]() | [Network]() |
+| [State](Elements-Control-State) | [Single-Track]() | [OSC]() |
+| [Clock](Elements-Control-Clock) | [Delay]() | [Ableton Link]() |
+| [Trigger](Elements-Control-Trigger) | [Panner]() | [MIDI]() |
+| [Logic](Elements-Control-Logic) | [Noise]() | [Timecode Trigger]() |
+| [XY](Elements-Control-XY) | [Mixer]() |
+| [A/B Switcher](Elements-Control-AB-Switcher) | |
+| [Slider](Elements-Control-Slider) | |
 
 ## Element Templates
 
