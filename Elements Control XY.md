@@ -2,7 +2,7 @@ Element Type: Control
 
 The XY Element provides a simple grid that allows you to move an object and generate a set of values corresponding to that object’s XYZ position along with its spread. 
 
-[[/images/Elements/Control/XY/ElementsControlXYOverview.png]]
+<!-- Picture here; the current Overview image is outdated -->
 
 All the sub-tabs (minus the final one, `XY`) feature an overview of the XY pad on the right half of the details view that lets you manipulate objects. The left half contains all the pertinent information for each sub-tab. The two halves can be resized by dragging the column dividing the view down the middle.
 
