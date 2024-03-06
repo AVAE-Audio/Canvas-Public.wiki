@@ -1,5 +1,3 @@
-# Multi-Track
-
 Element Type: Audio
 
 The Multi-Track element is an element that can contain several tracks of multi-channel audio, with several features that are typically relegate to Digital Audio Workstations, such as channel volume automation and non-destructive clip editing. 
