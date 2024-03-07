@@ -85,8 +85,6 @@ Several of the elements (primarily audio elements) have two additional tabs that
 * [Mixer](Elements-Tab-Mixer)
 * [Fades](elements-Tab-Fades)
 
-<!-- TODO: Should probably put the Mixer (and maybe fade?) tabs here since multiple elements reference them.  -->
-
 ## List of Elements
 
 | Control | Audio | External |

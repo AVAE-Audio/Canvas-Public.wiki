@@ -20,7 +20,7 @@ Audio connections can only be connected with other audio connections; you can’
 
 ## Control Connections
 
-Control connections are the second type of connection, which are used to pass non-audio information between the `Actions` of elements (for more information on that, see [Actions](Elements-Actions)). Control connections pass information like ‘fired’ triggers, or XYZ(s) values from an XY element, or a slider value. 
+Control connections are the second type of connection, which are used to pass non-audio information between the `Actions` of elements (for more information on that, see [Actions](Elements-Tab-Actions)). Control connections pass information like ‘fired’ triggers, or XYZ(s) values from an XY element, or a slider value. 
 
 Control connections are denoted by the grey circles below the header of the element in Canvas view, as shown here. 
 
