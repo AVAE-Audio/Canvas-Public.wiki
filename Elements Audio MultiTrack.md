@@ -174,10 +174,10 @@ After these options appears a list of all the other markers in the element that 
 
 While each audio element includes the Mixer tab as part of its options, the specific inputs for that element differ based on the specific type of element it is. In the case of the Multi-track element, the inputs are the tracks in the multitrack itself. As you update the names of the tracks, the names will be updated in the Mixer tab as well, and will include as many channels as that track has (a stereo track will have 2 channels, a mono track will only have 1, a 5.1 file would generate 6 tracks, etc.)
 
-[Mixer Tab](Multi-Track%20c4cf34aab99443f8a58ba817dfcc04db/Mixer%20Tab%20bd4442990f654813ba715177e4c13677.md)
+[Mixer Tab](Elements-Tab-Mixer)
 
 ---
 
 # Fades
 
-[Fades Tab](Multi-Track%20c4cf34aab99443f8a58ba817dfcc04db/Fades%20Tab%20d11b6d65780f490eb1684144b75e5085.md)
+[Fades Tab](Elements-Tab-Fades)

@@ -26,4 +26,4 @@ The true power in actions comes in being able to link several smaller items toge
 
 # Connecting Actions
 
-Action information is passed through `control connections`. Information on this can be found in the page on [Connections](Elements-Connections). 
+Action information is passed through `control connections`. Information on this can be found in the page on [Connections](Elements-Tab-Connections). 

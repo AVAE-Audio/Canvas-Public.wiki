@@ -77,9 +77,13 @@ Selecting an element will populate the `Details` view with information about tha
 >[!TIP]
 >You can switch between the tabs by pressing the numbers across the top of your keyboard; `1` will navigate to the Basic tab, `2` will navigate to Actions, `3` will go to Connections, and so forth (depending on how many extra tabs the element has in the Details view).
 
-Start by learning more about [Element Basics](Elements-Basics) that are shared across all elements and the two major factors that make Canvas work like it does: 
-* [Actions](Elements-Actions)
-* [Connections](Elements-Connections)
+Start by learning more about [Element Basics](Elements-Tab-Basics) that are shared across all elements and the two major factors that make Canvas work like it does: 
+* [Actions](Elements-Tab-Actions)
+* [Connections](Elements-Tab-Connections)
+
+Several of the elements (primarily audio elements) have two additional tabs that are shared across them. We include them here for reference:
+* [Mixer](Elements-Tab-Mixer)
+* [Fades](elements-Tab-Fades)
 
 <!-- TODO: Should probably put the Mixer (and maybe fade?) tabs here since multiple elements reference them.  -->
 
