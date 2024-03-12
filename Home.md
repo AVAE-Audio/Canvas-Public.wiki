@@ -153,7 +153,7 @@ The `Keyboard` section allows you to adjust any of the hotkeys that are built in
 | --- | --- |
 | [Network](Preferences-Network) | [Users]() |
 | [OSC](Preferences-OSC) | [States]() |
-| [MIDI](Preferences-MIDI) | [Templates](Preferences-Templates) |
+| [MIDI](Preferences-MIDI) | [Templates](Preferences-Internal-Templates) |
 | [Timecode](Preferences-Timecode) | [Playheads](Preferences-Playheads) |
 | [Ableton Link]() | [Plugins]() |
 

@@ -28,6 +28,7 @@
 * [Mixer Tab](Elements-Tab-Mixer)
 * [Fades Tab](Elements-Tab-Fades)
 
+
     <details><summary>Control Elements</summary>
 
     * [Meta](Elements-Control-Meta)
@@ -69,7 +70,7 @@
 
 <details><summary> Layouts </summary>
 
-* [Primary Layouts](Laytouts-Primary)
+* [Primary Layouts](Layouts-Primary)
 
 </details>
 
