@@ -22,43 +22,46 @@
 
 <details><summary> Elements </summary>
 
-* [Element Basics](Elements%20-%20Basics)
-* [Actions](Elements-Actions)
-* [Connections](Elements-Connections)
+* [Element Basics](Elements-Tab-Basics)
+* [Actions](Elements-Tab-Actions)
+* [Connections](Elements-Tab-Connections)
+* [Mixer Tab](Elements-Tab-Mixer)
+* [Fades Tab](Elements-Tab-Fades)
+
     <details><summary>Control Elements</summary>
 
-    * [Meta]()
-    * [Group]()
-    * [State]()
-    * [Clock]()
-    * [Trigger]()
-    * [Logic]()
-    * [XY]()
-    * [A/B Switcher]()
-    * [Slider]()
+    * [Meta](Elements-Control-Meta)
+    * [Group](Elements-Control-Group)
+    * [State](Elements-Control-State)
+    * [Clock](Elements-Control-Clock)
+    * [Trigger](Elements-Control-Trigger)
+    * [Logic](Elements-Control-Logic)
+    * [XY](Elements-Control-XY)
+    * [A/B Switcher](Elements-Control-AB-Switcher)
+    * [Slider](Elements-Control-Slider)
 
     </details>
 
     <details><summary>Audio Elements</summary>
 
-    * [Multi-Track]()
-    * [Plugin]()
-    * [Single-Track]()
-    * [Delay]()
-    * [Panner]()
-    * [Noise]()
-    * [Mixer]()
+    * [Multi-Track](Elements-Audio-MultiTrack)
+    * [Plugin](Elements-Audio-Plugin)
+    * [Single-Track](Elements-Audio-SingleTrack)
+    * [Delay](Elements-Audio-Delay)
+    * [Panner](Elements-Audio-Panner)
+    * [Noise](Elements-Audio-Noise)
+    * [Mixer](Elements-Audio-Mixer)
 
     </details>
 
     <details><summary>External Elements</summary>
 
-    * [Timecode Generator]()
-    * [Network]()
-    * [OSC]()
-    * [Ableton Link]()
-    * [MIDI]()
-    * [Timecode Trigger]()
+    * [Timecode Generator](Elements-External-Timecode-Generator)
+    * [Network](Elements-External-Network)
+    * [OSC](Elements-External-OSC)
+    * [Ableton Link](Elements-External-Ableton-Link)
+    * [MIDI](Elements-External-MIDI)
+    * [Timecode Trigger](Elements-External-Timecode-Trigger)
 
     </details>
 
@@ -66,14 +69,14 @@
 
 <details><summary> Layouts </summary>
 
-* [Primary Layouts](Primary%20Layouts)
+* [Primary Layouts](Laytouts-Primary)
 
 </details>
 
 <details><summary> Preferences </summary>
 
+* [General Preferences](Home#preferences)
 * [Audio System](Preferences-Audio)
-* [User System](Preferences-User)
     <details><summary> External Preferences </summary>
     
     * [Network](Preferences-Network)
