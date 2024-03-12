@@ -89,12 +89,12 @@ Several of the elements (primarily audio elements) have two additional tabs that
 
 | Control | Audio | External |
 | --- | --- | --- |
-| [Meta](Elements-Control-Meta) | [Multi-Track](Elements-Audio-MultiTrack) | [Timecode Generator]() |
-| [Group](Elements-Control-Group) | [Plugin](Elements-Audio-Plugin) | [Network]() |
-| [State](Elements-Control-State) | [Single-Track](Elements-Audio-SingleTrack) | [OSC]() |
-| [Clock](Elements-Control-Clock) | [Delay](Elements-Audio-Delay) | [Ableton Link]() |
-| [Trigger](Elements-Control-Trigger) | [Panner](Elements-Audio-Panner) | [MIDI]() |
-| [Logic](Elements-Control-Logic) | [Noise](Elements-Audio-Noise) | [Timecode Trigger]() |
+| [Meta](Elements-Control-Meta) | [Multi-Track](Elements-Audio-MultiTrack) | [Timecode Generator](Elements-External-Timecode-Generator) |
+| [Group](Elements-Control-Group) | [Plugin](Elements-Audio-Plugin) | [Network](Elements-External-Network) |
+| [State](Elements-Control-State) | [Single-Track](Elements-Audio-SingleTrack) | [OSC](Elements-External-OSC) |
+| [Clock](Elements-Control-Clock) | [Delay](Elements-Audio-Delay) | [Ableton Link](Elements-External-Ableton-Link) |
+| [Trigger](Elements-Control-Trigger) | [Panner](Elements-Audio-Panner) | [MIDI](Elements-External-MIDI) |
+| [Logic](Elements-Control-Logic) | [Noise](Elements-Audio-Noise) | [Timecode Trigger](Elements-External-Timecode-Trigger) |
 | [XY](Elements-Control-XY) | [Mixer](Elements-Audio-Mixer) |
 | [A/B Switcher](Elements-Control-AB-Switcher) | |
 | [Slider](Elements-Control-Slider) | |
