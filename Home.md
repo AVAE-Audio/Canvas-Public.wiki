@@ -90,12 +90,12 @@ Several of the elements (primarily audio elements) have two additional tabs that
 | Control | Audio | External |
 | --- | --- | --- |
 | [Meta](Elements-Control-Meta) | [Multi-Track](Elements-Audio-MultiTrack) | [Timecode Generator]() |
-| [Group](Elements-Control-Group) | [Plugin]() | [Network]() |
-| [State](Elements-Control-State) | [Single-Track]() | [OSC]() |
-| [Clock](Elements-Control-Clock) | [Delay]() | [Ableton Link]() |
-| [Trigger](Elements-Control-Trigger) | [Panner]() | [MIDI]() |
-| [Logic](Elements-Control-Logic) | [Noise]() | [Timecode Trigger]() |
-| [XY](Elements-Control-XY) | [Mixer]() |
+| [Group](Elements-Control-Group) | [Plugin](Elements-Audio-Plugin) | [Network]() |
+| [State](Elements-Control-State) | [Single-Track](Elements-Audio-SingleTrack) | [OSC]() |
+| [Clock](Elements-Control-Clock) | [Delay](Elements-Audio-Delay) | [Ableton Link]() |
+| [Trigger](Elements-Control-Trigger) | [Panner](Elements-Audio-Panner) | [MIDI]() |
+| [Logic](Elements-Control-Logic) | [Noise](Elements-Audio-Noise) | [Timecode Trigger]() |
+| [XY](Elements-Control-XY) | [Mixer](Elements-Audio-Mixer) |
 | [A/B Switcher](Elements-Control-AB-Switcher) | |
 | [Slider](Elements-Control-Slider) | |
 
