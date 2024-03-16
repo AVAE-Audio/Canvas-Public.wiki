@@ -158,6 +158,8 @@ The `Keyboard` section allows you to adjust any of the hotkeys that are built in
 | [Timecode](Preferences-Timecode) | [Playheads](Preferences-Playheads) |
 | [Ableton Link](Preferences-External-Ableton-Link) | [Plugins](Preferences-Internal-Plugins) |
 
+---
+
 # Server/Client
 
 Canvas as an application is built around a server/client networking model. 'Under the hood' Canvas is running a server that manages all of the audio playback and processing that occurs in the workspace, and then a client that connects to the server to allow a user to edit the workspace, import audio, control playback, and everything else that you interact with in Canvas. If you are only ever using one computer, this won't affect you at all (and you won't hardly ever notice it). The power behind Canvas operating on this model is more apparent when you start connecting several computers to the network. 
