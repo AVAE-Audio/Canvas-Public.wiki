@@ -22,7 +22,7 @@ Once a user is selected, you are directed to the `Manage Workspaces` tab. This g
 
 [[images/CanvasLauncher/SharedWorkspaceAvailable.png]]
 
-Canvas is built around a server-client model. This serves as an effective way to let collaborators all work together at once, or to distribute an audio system throughout a venue that would be otherwise be difficult to make a cohesive design in, for example. The `Shared Workspaces` section automatically discovers any other instances of Canvas running on the local network. 
+Canvas is built around a [server-client](Home#serverclient) model. This serves as an effective way to let collaborators all work together at once, or to distribute an audio system throughout a venue that would be otherwise be difficult to make a cohesive design in, for example. The `Shared Workspaces` section automatically discovers any other instances of Canvas running on the local network. 
 
 >[!IMPORTANT]
 >If you aren’t seeing a workspace that you think you should, we suggest adjusting the service order of your networks, or turning off/unplugging other networks until you find the network with the workspace you want to connect to, and then setting that as the highest priority network. To figure out how to do this, [see here for Macs](https://support.apple.com/guide/mac-help/change-order-network-services-mac-mchlp2711/mac), [here for Windows 10](https://www.windowscentral.com/how-change-priority-order-network-adapters-windows-10), and [here for Windows 11](https://answers.microsoft.com/en-us/windows/forum/all/how-to-set-the-priorty-of-different-network/ae709262-f00c-4341-b87e-65d3a41ae3b3).
@@ -44,8 +44,9 @@ After selecting the workspace you want to connect to, you are presented with thr
 ### New Additional
 
 `New Additional` will create another workspace on the local computer that works in tandem with the primary workspace. It provides a way to access another set of outputs from a different computer, while still providing control over the entire system. 
-<!-- TODO: Once the server/client pages are written, it needs a link to that page -->
-<!-- This is explained in much greater detail in ## Backlink needed ##.  -->
+
+>[!Tip]
+> For information on how this process works, we suggest reading more about the [Server/Client model](Home#serverclient).
 
 After selecting `New Additional`, you are presented with a save dialogue to choose where you want to save the new workspace. Audio files will be stored at that location, so usual considerations apply when choosing where to save (available space, read/write speeds, etc.). 
 

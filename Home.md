@@ -160,9 +160,16 @@ The `Keyboard` section allows you to adjust any of the hotkeys that are built in
 
 # Server/Client
 
+Canvas as an application is built around a server/client networking model. 'Under the hood' Canvas is running a server that manages all of the audio playback and processing that occurs in the workspace, and then a client that connects to the server to allow a user to edit the workspace, import audio, control playback, and everything else that you interact with in Canvas. If you are only ever using one computer, this won't affect you at all (and you won't hardly ever notice it). The power behind Canvas operating on this model is more apparent when you start connecting several computers to the network. 
 
+>[!Note]
+> Throughout Canvas, the server is often referred to as the `Engine` (as in, Audio Engine), and the client will be referred to as the `View`. 
 
 ## Client Only
+
+The simplest example of adding a second computer onto the network is with a `Client Only` connection. After connecting a second computer to the same network, Canvas is able to detect the first instance of Canvas already running and connect to it as just a client. The second (and third and fourth if you wanted) computer won't process any audio itself, but will provide another view that controls the server running on the first computer. This allows a designer to control Canvas running on a computer in a sound booth from a tech table, or a stage manager to monitor progress of actively running cues from their own computer. 
+
+Setting up a client only connection is relatively simple. When opening Canvas you are presented with [The Canvas Launcher](Canvas-Launcher), which will automatically show you any instances of Canvas that are already running on the network. From there, you can [Launch as a Client](Canvas-Launcher#Launch-as-Client) and away you go. Following those links will expalin this process in much more depth.
 
 ## Additional Systems
 
