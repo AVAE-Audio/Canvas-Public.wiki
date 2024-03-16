@@ -10,4 +10,6 @@ The matrix tab for a multitrack element with two stereo tracks, routed to the ma
 
 The left side of the screen give information about the size of the mixer, lets you hide individual inputs and outputs, and choose the view of the mixer. Input will organize the matrix by inputs, Output by outputs, and then Matrix is a more traditional matrix mixer that will be familiar to those with digital matrices used in DSP and some digital consoles with inputs as rows and outputs as columns. 
 
-The mixer itself gives level control for every channel of every input and output, as well as Mute and Solo capabilities. Crosspoints will create the routing for the matrix, deciding what input channels go to what output channels. You can use Command, Option, or Control + click to quickly patch 1:1, rows, or columns respectively.
+The mixer itself gives level control for every channel of every input and output, as well as Mute and Solo capabilities. Crosspoints will create the routing for the matrix, deciding what input channels go to what output channels. 
+>[!TIP]
+>You can use Command, Option, or Control + click to quickly patch 1:1, rows, or columns respectively.
