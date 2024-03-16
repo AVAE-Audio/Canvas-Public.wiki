@@ -28,3 +28,5 @@ The Cue Stack contains the cues themselves, and serves several function. It prov
 Welcome to the Advanced Layout!! This is Canvas’s primary viewport. By default we include (from top to bottom, left to right) [Element List](), [Canvas List](), [The Canvas](), [Details](), [The Cues](), [The Palette](). 
 
 The Advanced Layout is Canvas’s primary viewport because it centers `The Canvas` which is the primary edit pane in the center of the window.
+
+<!-- Should link this  -->

@@ -108,6 +108,25 @@ By default, every time you create an element it is created in the same state wit
 
 Canvas’ interface is built around windows that each provide specific functionality. Each window can be resized, adjusted, and manipulated in a variety of ways. For many, this provides the flexibility needed to craft their interface to the specific needs of their particular production. For others, getting up and running quickly is of more importance. To this end, Canvas includes two ‘primary’ layouts, `Basic` and `Advanced`. [Start by checking out a brief overview of the primary layouts](Layouts-Primary) before continuing on to a more in-depth discussion of the possibilities that Canvas’ layout system provides. 
 
+## List of Views
+
+<!-- Unless you can think of a better header, I'm just gonna leave it blank -->
+
+| Workspace Views | Monitoring Views |
+| --- | --- |
+| [Elements]() | [Active]() |
+| [Canvas List]() | [Timecode Monitor]() |
+| [Canvas]() | [OSC Monitor]() |
+| [Details]() | [MIDI Monitor]() |
+| [Cues]() | [Network Monitor]() |
+| [Cue Lists]() |
+| [Palette]() |
+| [Chat]() |
+| [Globals]() |
+| [Transport]() |
+| [Messages]() |
+| [State]() |
+
 ## Working With Layouts
 
 Tabs
@@ -116,9 +135,13 @@ Docking
 
 A Word on view-dependent shortcuts (need to mention somewhere that keyboard shortcuts will only work on the actively selected view)
 
-## List of Views
+<!-- ## User Layouts -->
 
-[List of Views]()
+<!-- Definitely want to explain this, but again can wait until after USITT -->
+
+<!-- ## Installed Layouts -->
+
+<!-- Thinking another page that lists all of the installed layouts and their componenet views might be helpful, but this can probably wait until after USITT -->
 
 ## Production Mode
 
@@ -175,15 +198,20 @@ Setting up a client only connection is relatively simple. When opening Canvas yo
 
 ## Additional Systems
 
+---
+
 # Cue Lists
 
 ## Playheads
 
 ## Control Buttons
 
+---
+
 # States
 
 <!-- Should include something about these in the ‘Actions’ page  -->
+---
 
 # Globals
 
