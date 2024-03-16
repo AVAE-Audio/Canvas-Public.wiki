@@ -1,3 +1,5 @@
 [[/images/Preferences/PluginPreferences.png]]
 
-This is a page for Plugin preferences
+The `Plugins Preferences` page shows you all of the plugins that Canvas found on startup and are available to you. You can sort the plugins alphabetically by `Name`, `Manufacturer`, `Type` (VST3, AudioUnit, etc.), and `Category`. Clicking on `Options` will allow you to `Rescan` for new plugins or `Clear` plugins (which might be hepful when troubleshooting). Note that currently, Canvas only supports VST3 and AudioUnit plugins. 
+
+Canvas displays plugins based on what is available to each user. While you can control and edit plugins from a remote client or a different workspace, the sound file has to leave the sound system associated with that user in order for the plugin to work. So if computer A has a plugin that you want to use, you can only use it on sounds that will leave the audio system associated with computer A, and not another system on the workspace. 
