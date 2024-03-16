@@ -119,7 +119,7 @@ A Word on view-dependent shortcuts (need to mention somewhere that keyboard shor
 
 [List of Views]()
 
-## Production View
+## Production Mode
 
 ---
 
@@ -127,7 +127,7 @@ A Word on view-dependent shortcuts (need to mention somewhere that keyboard shor
 
 ## General
 
-The `General` preferences sets workspace behavior that is stored and carried over with each user. This way, if you need to switch computers all of your settings will move as well. 
+The `General` preferences sets workspace behavior that is stored and carried over with each user. This way, if you need to switch computers all of your settings will move as well (ee [User Prefences](Preferences-Internal-Users) for more info)
 
 `Workspace` provides for autosave and font sizes for the workspace. Backups are stored in the `backupfiles` folder that is created and stored in the larger project folder. This folder can start to grow after a while, so it is recommended that during run of show you decrease the frequency of the autosave, or regularly go through and keep selected ones for an archival during the technical process. 
 
@@ -151,11 +151,11 @@ The `Keyboard` section allows you to adjust any of the hotkeys that are built in
 
 | External Preferences | Internal Preferences |
 | --- | --- |
-| [Network](Preferences-Network) | [Users]() |
-| [OSC](Preferences-OSC) | [States]() |
+| [Network](Preferences-Network) | [Users](Preferences-Internal-Users) |
+| [OSC](Preferences-OSC) | [States](Preferences-Internal-States) |
 | [MIDI](Preferences-MIDI) | [Templates](Preferences-Internal-Templates) |
 | [Timecode](Preferences-Timecode) | [Playheads](Preferences-Playheads) |
-| [Ableton Link]() | [Plugins]() |
+| [Ableton Link](Preferences-External-Ableton-Link) | [Plugins](Preferences-Internal-Plugins) |
 
 # Server/Client
 

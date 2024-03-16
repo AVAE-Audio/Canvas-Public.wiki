@@ -1,0 +1,5 @@
+[[/images/Preferences/UsersPreferences.png]]
+
+When creating a Canvas workspace, a ``User`` must be made as part of that process. This serves two functions; first it allows you to save the [general preferences](Home#general) so that if you have two or more people working on a workspace (or one person between several workspaces across several computers) those preferences will change/move with the user. The second is it allows you to quickly identify all of the users/computers on a networked system and check their connection status. 
+
+`Connected` will light up green when that user is connected to the Canvas workspace. `User` is the name of the user. `Engine` will light green when that user is connected to a workspace running an audio engine. This is particuarly helpful when using several connected computers to see who is just remoting. `View` indicates that the user has a screen connected to the workspace (as in a remote client). `Remove` allows you to delete users from the system. 

@@ -84,17 +84,17 @@
     * [OSC](Preferences-OSC)
     * [MIDI](Preferences-MIDI)
     * [Timecode](Preferences-Timecode)
-    * [Ableton Link](Preferences-Ableton-Link)
+    * [Ableton Link](Preferences-External-Ableton-Link)
 
     </details>
 
     <details><summary> Internal Preferences </summary>
     
-    * [Users](Preferences-Users)
-    * [States](Preferences-States)
-    * [Templates](Preferences-Templates)
+    * [Users](Preferences-Internal-Users)
+    * [States](Preferences-Internal-States)
+    * [Templates](Preferences-Internal-Templates)
     * [Playheads](Preferences-Playheads)
-    * [Plugins](Preferences-Plugins)
+    * [Plugins](Preferences-Internal-Plugins)
 
     </details>
 
