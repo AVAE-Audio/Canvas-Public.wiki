@@ -100,6 +100,7 @@ Several of the elements (primarily audio elements) have two additional tabs that
 | [Slider](Elements-Control-Slider) | |
 
 ## Element Templates
+By default, every time you create an element it is created in the same state with the same default options. If you find yourself making several changes to an element to be able to fit a specific speaker system or with a specific naming convention, Canvas provides a way to save those changes and recall them repeatedly. It does this through the used of `Templates`. They allow you to create a copy of an element that saves all the settings you want, and then insert them like you would a regular element. Templates can even be saved and transferred between workspaces to be reused from show to show. More information about this process is included in the [Template Preferences](Preferences-Internal-Templates) page. 
 
 ---
 
