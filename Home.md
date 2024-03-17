@@ -210,7 +210,8 @@ Setting up a client only connection is relatively simple. When opening Canvas yo
 
 # States
 
-<!-- Should include something about these in the ‘Actions’ page  -->
+The concept behind states comes from the video games concepts of states (Wwise), parameters (FMOD), or variables. 
+
 ---
 
 # Globals
