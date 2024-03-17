@@ -9,7 +9,7 @@
 * [Preferences](Home/#Preferences)
 * [Server/Client](Home/#serverclient)
 * [Cue Lists](Home/#cue%20lists)
-* [States](Home/#states)
+* [States](states)
 * [Globals](Home/#globals)
 
 </details>
