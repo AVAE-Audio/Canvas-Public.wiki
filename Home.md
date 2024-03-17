@@ -211,6 +211,7 @@ Setting up a client only connection is relatively simple. When opening Canvas yo
 # States
 
 The concept behind states comes from the video games concepts of states (Wwise), parameters (FMOD), or variables. If you want to make sure that an element only fires at certain points in the show or given certain conditions, states are how you can do that. [Check out more on the States page](states).
+
 [[images/States/statesImage00.png]]
 
 ---
