@@ -25,8 +25,27 @@ States can also have children states. Using the example from the images: if my p
 
 [[images/States/statesImage03B.png]]
 
-Currently only available in the preferences window, you can create presets of enable/disable states for all of your 
+From the preferences window or the [States View](#states-view), you can create presets of enable/disable selections for all of your states. You can add a new state preset in the bottom right of the column, double click on the name of the preset to rename it, and hit `Save` to store the current States selections. Whenever you want to return to this saved state, select the `Load` button to recall. 
 
 # States Element
 
+[[images/States/statesImage07.png]]
+
+The States Element exists to trigger state changes. You will opt partiular states into being set by the States Element when fired, and then set whether you will want the state to be enabled or disabled. The current state of the elements are reflected by the text color. White text signifies a currently enabled state, and grey text signifies a currently disabled state. 
+
+[[images/States/statesImage08.png]]
+[[images/States/statesImage09.png]]
+
 # States in the Actions Tab
+
+[[images/States/statesImage04.png]]
+
+Back in the Actions Tab of an element we want to control with a state, we can select the action we want to control and see a different window on the right side. In the far top right, we can `Enable States for Action` to enable the menu. If we want to opt in a state, we can check the box next to that state. In order for that Action to now fire, *all* assigned States must be enabled. If any States assigned are disabled, the Action will do nothing. 
+
+[[images/States/statesImage06.png]]
+
+# States View
+
+
+
+If you are looking to toggle state statuses manually or trigger State Presets without opening the preferences menu, you can do that here in the States View! It is also a great way of monitoring the current statuses of all of your states along side all of your other views. 

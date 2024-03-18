@@ -91,7 +91,7 @@ Several of the elements (primarily audio elements) have two additional tabs that
 | --- | --- | --- |
 | [Meta](Elements-Control-Meta) | [Multi-Track](Elements-Audio-MultiTrack) | [Timecode Generator](Elements-External-Timecode-Generator) |
 | [Group](Elements-Control-Group) | [Plugin](Elements-Audio-Plugin) | [Network](Elements-External-Network) |
-| [State](Elements-Control-State) | [Single-Track](Elements-Audio-SingleTrack) | [OSC](Elements-External-OSC) |
+| [State](States/#states-element) | [Single-Track](Elements-Audio-SingleTrack) | [OSC](Elements-External-OSC) |
 | [Clock](Elements-Control-Clock) | [Delay](Elements-Audio-Delay) | [Ableton Link](Elements-External-Ableton-Link) |
 | [Trigger](Elements-Control-Trigger) | [Panner](Elements-Audio-Panner) | [MIDI](Elements-External-MIDI) |
 | [Logic](Elements-Control-Logic) | [Noise](Elements-Audio-Noise) | [Timecode Trigger](Elements-External-Timecode-Trigger) |
@@ -125,7 +125,7 @@ Canvas’ interface is built around windows that each provide specific functiona
 | [Globals]() |
 | [Transport]() |
 | [Messages]() |
-| [State]() |
+| [State](States/#states-view) |
 
 ## Working With Layouts
 
@@ -176,7 +176,7 @@ The `Keyboard` section allows you to adjust any of the hotkeys that are built in
 | External Preferences | Internal Preferences |
 | --- | --- |
 | [Network](Preferences-Network) | [Users](Preferences-Internal-Users) |
-| [OSC](Preferences-OSC) | [States](Preferences-Internal-States) |
+| [OSC](Preferences-OSC) | [States](States/#states-preferences) |
 | [MIDI](Preferences-MIDI) | [Templates](Preferences-Internal-Templates) |
 | [Timecode](Preferences-Timecode) | [Playheads](Preferences-Playheads) |
 | [Ableton Link](Preferences-External-Ableton-Link) | [Plugins](Preferences-Internal-Plugins) |
@@ -210,11 +210,6 @@ Setting up a client only connection is relatively simple. When opening Canvas yo
 
 # States
 
-The concept behind states comes from the video games concepts of states (Wwise), parameters (FMOD), or variables. If you want to make sure that an element only fires at certain points in the show or given certain conditions, states are how you can do that. [Check out more on the States page](states).
+The concept behind states comes from the video games concepts of states, parameters, or variables. If you want to make sure that an element only fires at certain points in the show or given certain conditions, states are how you can do that. [Check out more on the States page](states).
 
 [[images/States/statesImage00.png]]
-
----
-
-# Globals
-

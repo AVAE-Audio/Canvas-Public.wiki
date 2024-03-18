@@ -9,7 +9,7 @@
 * [Preferences](Home/#Preferences)
 * [Server/Client](Home/#serverclient)
 * [Cue Lists](Home/#cue%20lists)
-* [States](states)
+* [States](#States)
 * [Globals](Home/#globals)
 
 </details>
@@ -33,7 +33,7 @@
 
     * [Meta](Elements-Control-Meta)
     * [Group](Elements-Control-Group)
-    * [State](Elements-Control-State)
+    * [State](States/#states-element)
     * [Clock](Elements-Control-Clock)
     * [Trigger](Elements-Control-Trigger)
     * [Logic](Elements-Control-Logic)
@@ -91,7 +91,7 @@
     <details><summary> Internal Preferences </summary>
     
     * [Users](Preferences-Internal-Users)
-    * [States](Preferences-Internal-States)
+    * [States](States/#states-preferences)
     * [Templates](Preferences-Internal-Templates)
     * [Playheads](Preferences-Playheads)
     * [Plugins](Preferences-Internal-Plugins)
