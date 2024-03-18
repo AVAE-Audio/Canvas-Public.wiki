@@ -127,13 +127,13 @@ Canvas’ interface is built around windows that each provide specific functiona
 | [Messages]() |
 | [State](States/#states-view) |
 
-## Working With Layouts
+<!-- ## Working With Layouts -->
 
-Tabs
+<!-- Tabs
 
 Docking
 
-A Word on view-dependent shortcuts (need to mention somewhere that keyboard shortcuts will only work on the actively selected view)
+A Word on view-dependent shortcuts (need to mention somewhere that keyboard shortcuts will only work on the actively selected view) -->
 
 <!-- ## User Layouts -->
 
@@ -143,7 +143,7 @@ A Word on view-dependent shortcuts (need to mention somewhere that keyboard shor
 
 <!-- Thinking another page that lists all of the installed layouts and their componenet views might be helpful, but this can probably wait until after USITT -->
 
-## Production Mode
+<!-- ## Production Mode -->
 
 ---
 
@@ -202,9 +202,7 @@ Setting up a client only connection is relatively simple. When opening Canvas yo
 
 # Cue Lists
 
-## Playheads
-
-## Control Buttons
+While Canvas provides a lot of flexibility to adapt to changing show conditions or respond to outside commands, Canvas features a robust system for creating cue lists that can be played back in a repeatable, consistent manner that is common in most traditional theatre. You can read more about cue lists by checking out [the page on Cue Lists](Cue-Lists) or by working through [Quick Start #1](Quick-Start-1-Playback-from-a-Cue-List).
 
 ---
 
