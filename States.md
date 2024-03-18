@@ -46,6 +46,6 @@ Back in the Actions Tab of an element we want to control with a state, we can se
 
 # States View
 
-
-
 If you are looking to toggle state statuses manually or trigger State Presets without opening the preferences menu, you can do that here in the States View! It is also a great way of monitoring the current statuses of all of your states along side all of your other views. 
+
+[[images/States/statesImage10.png]]
