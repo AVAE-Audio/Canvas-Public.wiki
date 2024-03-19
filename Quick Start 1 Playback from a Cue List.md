@@ -6,14 +6,14 @@ After creating a user, you are presented with [The Canvas Launcher](Canvas-Launc
 
 [[/images/QuickStart1/QS1_02.PNG]]
 
-The layout has two main sections: [The Cue List](Cue-Lists) and The [Detail Section](Elements-Tab-Basics). Before continuing, it is important to check that your `Audio Playback Device` is set correctly. Start by opening the preferences for your workspace; on Mac, click on `Canvas-Beta` in the menu bar, and then preferences. On Windows, it is under File → Preferences. 
+The layout has two main sections: [Cues](View-Workspace-Cues) and Details. Before continuing, it is important to check that your `Audio Playback Device` is set correctly. Start by opening the preferences for your workspace; on Mac, click on `Canvas-Beta` in the menu bar, and then preferences. On Windows, it is under File → Preferences. 
 
 <!-- Need to update the detail section link -->
 
 >[!NOTE]
 >Alternatively, you can use the keyboard shortcuts `cmd+,` on Mac or `ctrl+,` on Windows.
 
-With the preferences window open, you now select the `Audio` tab, which presents you with the an overview of the entire system that will be used. It is important to note that Canvas abstracts the `Audio System` from the actual hardware that is used to play back the audio, since you can have several computers all working together on the same ‘system.’ For more information, see [Audio System](Preferences-Audio). For our purposes, click on the `Users` sub-tab on the top, which will let you select the audio interface to use. In the example below, the Focusrite 4i4 was used, and thus selected to be the `output device`. The `Input Device` can be left as whatever the default value was. 
+With the preferences window open, you now select the `Audio` tab, which presents you with the an overview of the entire system that will be used. It is important to note that Canvas abstracts the `Audio System` from the actual hardware that is used to play back the audio, since you can have several computers all working together on the same ‘system.’ For more information, see [Audio System](Preferences-Audio). For our purposes, click on the `Users` sub-tab on the top, which will let you select the audio interface to use. In the example below, the Scarlett 4i4 was used, and thus selected to be the `output device`. The `Input Device` can be left as whatever the default value was. 
 
 [[/images/QuickStart1/QS1_03.GIF]]
 
@@ -49,7 +49,7 @@ To fade out the cue later on in the stack, start by duplicating the cue (accesse
 
 If you want to adjust how long the fade takes, select the cue you want to adjust and then go to the `Fades` tab at the bottom. Select the fade you want to adjust, and then type in your desired length in the box labeled `Full Duration`. 
 
-[!TIP]
+>[!TIP]
 >The `Fades` tab can also be selected by simply pressing `5` on your keyboard.
 
 
