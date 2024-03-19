@@ -202,7 +202,7 @@ Setting up a client only connection is relatively simple. When opening Canvas yo
 
 # Cue Lists
 
-While Canvas provides a lot of flexibility to adapt to changing show conditions or respond to outside commands, Canvas features a robust system for creating cue lists that can be played back in a repeatable, consistent manner that is common in most traditional theatre. You can read more about cue lists by checking out [the page on Cues](View-Workspace-Cues) or by working through [Quick Start #1](Quick-Start-1-Playback-from-a-Cue-List).
+While Canvas provides a lot of flexibility to adapt to changing show conditions or respond to outside commands, Canvas features a robust system for creating cue lists that can be played back in a repeatable, consistent manner. You can read more about cue lists by checking out [the page on Cues](View-Workspace-Cues) or by working through [Quick Start #1](Quick-Start-1-Playback-from-a-Cue-List).
 
 ---
 
