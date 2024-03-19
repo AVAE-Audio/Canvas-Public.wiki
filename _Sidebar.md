@@ -1,4 +1,9 @@
 [Home](Home)
+
+[FAQ](faq)
+
+[Reporting Templates](reporting)
+
 <details><summary> Main Documentation </summary>
 
 * [Quickstart Guides](Home/#Quick%20Start%20Guides)
