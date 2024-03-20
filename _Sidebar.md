@@ -41,7 +41,7 @@
     * [State](States/#states-element)
     * [Clock](Elements-Control-Clock)
     * [Trigger](Elements-Control-Trigger)
-    * [Logic](Elements-Control-Logic)
+    * Logic
     * [XY](Elements-Control-XY)
     * [A/B Switcher](Elements-Control-AB-Switcher)
     * [Slider](Elements-Control-Slider)
@@ -65,7 +65,7 @@
     * [Timecode Generator](Elements-External-Timecode-Generator)
     * [Network](Elements-External-Network)
     * [OSC](Elements-External-OSC)
-    * [Ableton Link](Elements-External-Ableton-Link)
+    * Ableton Link
     * [MIDI](Elements-External-MIDI)
     * [Timecode Trigger](Elements-External-Timecode-Trigger)
 
@@ -76,6 +76,9 @@
 <details><summary> Layouts </summary>
 
 * [Primary Layouts](Layouts-Primary)
+* [Details](View-Workspace-Details)
+* [Cues](View-Workspace-Cues)
+* [States](States/#states-view)
 
 </details>
 
@@ -89,7 +92,7 @@
     * [OSC](Preferences-OSC)
     * [MIDI](Preferences-MIDI)
     * [Timecode](Preferences-Timecode)
-    * [Ableton Link](Preferences-External-Ableton-Link)
+    * Ableton Link
 
     </details>
 
