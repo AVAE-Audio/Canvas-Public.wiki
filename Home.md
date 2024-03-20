@@ -92,9 +92,9 @@ Several of the elements (primarily audio elements) have two additional tabs that
 | [Meta](Elements-Control-Meta) | [Multi-Track](Elements-Audio-MultiTrack) | [Timecode Generator](Elements-External-Timecode-Generator) |
 | [Group](Elements-Control-Group) | [Plugin](Elements-Audio-Plugin) | [Network](Elements-External-Network) |
 | [State](States/#states-element) | [Single-Track](Elements-Audio-SingleTrack) | [OSC](Elements-External-OSC) |
-| [Clock](Elements-Control-Clock) | [Delay](Elements-Audio-Delay) | [Ableton Link](Elements-External-Ableton-Link) |
+| [Clock](Elements-Control-Clock) | [Delay](Elements-Audio-Delay) | Ableton Link |
 | [Trigger](Elements-Control-Trigger) | [Panner](Elements-Audio-Panner) | [MIDI](Elements-External-MIDI) |
-| [Logic](Elements-Control-Logic) | [Noise](Elements-Audio-Noise) | [Timecode Trigger](Elements-External-Timecode-Trigger) |
+| Logic | [Noise](Elements-Audio-Noise) | [Timecode Trigger](Elements-External-Timecode-Trigger) |
 | [XY](Elements-Control-XY) | [Mixer](Elements-Audio-Mixer) |
 | [A/B Switcher](Elements-Control-AB-Switcher) | |
 | [Slider](Elements-Control-Slider) | |
@@ -193,7 +193,7 @@ The `Keyboard` section allows you to adjust any of the hotkeys that are built in
 | [OSC](Preferences-OSC) | [States](States/#states-preferences) |
 | [MIDI](Preferences-MIDI) | [Templates](Preferences-Internal-Templates) |
 | [Timecode](Preferences-Timecode) | [Playheads](Preferences-Playheads) |
-| [Ableton Link](Preferences-External-Ableton-Link) | [Plugins](Preferences-Internal-Plugins) |
+| Ableton Link | [Plugins](Preferences-Internal-Plugins) |
 
 ---
 
