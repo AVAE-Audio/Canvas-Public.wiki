@@ -6,7 +6,7 @@ After creating a user, you are presented with [The Canvas Launcher](Canvas-Launc
 
 [[/images/QuickStart1/QS1_02.PNG]]
 
-The layout has two main sections: [Cues](View-Workspace-Cues) and Details. Before continuing, it is important to check that your `Audio Playback Device` is set correctly. Start by opening the preferences for your workspace; on Mac, click on `Canvas-Beta` in the menu bar, and then preferences. On Windows, it is under File → Preferences. 
+The layout has two main sections: [Cues](View-Workspace-Cues) and [Details](View-Workspace-Details). Before continuing, it is important to check that your `Audio Playback Device` is set correctly. Start by opening the preferences for your workspace; on Mac, click on `Canvas-Beta` in the menu bar, and then preferences. On Windows, it is under File → Preferences. 
 
 <!-- Need to update the detail section link -->
 
