@@ -196,7 +196,7 @@ The simplest example of adding a second computer onto the network is with a `Cli
 
 Setting up a client only connection is relatively simple. When opening Canvas you are presented with [The Canvas Launcher](Canvas-Launcher), which will automatically show you any instances of Canvas that are already running on the network. From there, you can [Launch as a Client](Canvas-Launcher#Launch-as-Client) and away you go. Following those links will expalin this process in much more depth.
 
-## Additional Systems
+<!-- ## Additional Systems -->
 
 ---
 
