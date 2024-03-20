@@ -114,7 +114,20 @@ Canvas’ interface is built around windows that each provide specific functiona
 
 | Workspace Views | Monitoring Views |
 | --- | --- |
-| [Elements]() | [Active]() |
+| Elements | Active |
+| Canvas List | Timecode Monitor |
+| Canvas | OSC Monitor |
+| [Details](View-Workspace-Cues) | MIDI Monitor |
+| [Cues](View-Workspace-Details) | Network Monitor |
+| Cue Lists |
+| Palette |
+| Chat |
+| Globals |
+| Transport |
+| Messages |
+| [State](States/#states-view) |
+
+<!-- | [Elements]() | [Active]() |
 | [Canvas List]() | [Timecode Monitor]() |
 | [Canvas]() | [OSC Monitor]() |
 | [Details]() | [MIDI Monitor]() |
@@ -125,7 +138,8 @@ Canvas’ interface is built around windows that each provide specific functiona
 | [Globals]() |
 | [Transport]() |
 | [Messages]() |
-| [State](States/#states-view) |
+| [State](States/#states-view) | -->
+
 
 <!-- ## Working With Layouts -->
 
