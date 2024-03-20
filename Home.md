@@ -117,8 +117,8 @@ Canvas’ interface is built around windows that each provide specific functiona
 | Elements | Active |
 | Canvas List | Timecode Monitor |
 | Canvas | OSC Monitor |
-| [Details](View-Workspace-Cues) | MIDI Monitor |
-| [Cues](View-Workspace-Details) | Network Monitor |
+| [Details](View-Workspace-Details) | MIDI Monitor |
+| [Cues](View-Workspace-Cues) | Network Monitor |
 | Cue Lists |
 | Palette |
 | Chat |
